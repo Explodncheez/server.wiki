@@ -9,4 +9,4 @@ Mechanics
 * Loot Chests
 * Safe Deposit
 * Wolves and Cats
-* * Shinies
+** Shinies
