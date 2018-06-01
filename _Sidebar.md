@@ -1,6 +1,6 @@
-**## Home**
+## Home
 
-**## Content**
+## Content
 * Land Claiming
 * Lodestones
 * Stew Pots
@@ -26,7 +26,7 @@
   * Overview
   * Rewards
 
-**## Mechanics**
+## Mechanics
 * Crafting Recipes
 * Commands
 * Loot Chests
