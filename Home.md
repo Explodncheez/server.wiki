@@ -6,8 +6,8 @@
 | :---: | --- |
 | 1 week | Nether becomes accessible |
 | 3 weeks | [Shadow Realm](https://github.com/Explodncheez/server/wiki/Shadow-Realm) becomes accessible |
-| 4 weeks | Mementos can be withdrawn from [Safe Deposit](https://github.com/Explodncheez/server/wiki/Safe-Deposit) |
-| 8 weeks | The End is accessible |
+| 4 weeks | Mementos can be withdrawn from [Safe Deposit](https://github.com/Explodncheez/server/wiki/Safe-Deposit) boxes |
+| 8 weeks | The End becomes accessible |
 
 | Other quick changes |
 | --- |
