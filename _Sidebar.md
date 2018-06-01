@@ -1,12 +1,40 @@
-Home
-Content
+**## Home**
+
+**## Content**
 * Land Claiming
 * Lodestones
+* Stew Pots
+* Power Tools
 * Quests
-* Guitars
-Mechanics
-* Crafting Recipes
-* Loot Chests
-* Safe Deposit
+* Guitars and Sheet Music
 * Wolves and Cats
   * Shinies
+  * Interactions
+  * Affection
+  * Level and EXP
+  * Trait and Ability List
+* Shadow Realm
+  * Augmenting Guide
+  * Augment and Scrap List
+* Mob Arena
+  * Overview
+  * Rewards
+* Mob Arena J
+  * Overview
+  * Rewards
+* Mob Arena V
+  * Overview
+  * Rewards
+
+**## Mechanics**
+* Crafting Recipes
+* Commands
+* Loot Chests
+  * Where to Find Special Loot
+  * Animal Masks
+  * Diamonder Equipment
+  * Defenders
+  * Spirit Shields
+  * Perfect Gems
+  * Legendary Treasures
+* Safe Deposit
