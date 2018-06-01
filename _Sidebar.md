@@ -6,7 +6,6 @@
 * [Commands](https://github.com/Explodncheez/server/wiki/Commands)
 * **Loot Chests**
   * [Overview](https://github.com/Explodncheez/server/wiki/Loot-Chests)
-  * [Where to Find Special Loot](https://github.com/Explodncheez/server/wiki/Special-Chest-Loot)
   * [Prismatic Dye](https://github.com/Explodncheez/server/wiki/Prismatic-Dye)
   * [Animal Masks](https://github.com/Explodncheez/server/wiki/Animal-Masks)
   * [Diamonder Equipment](https://github.com/Explodncheez/server/wiki/Diamonder-Equipment)
