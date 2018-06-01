@@ -1,6 +1,7 @@
 ![](https://lh5.googleusercontent.com/_zpk5rLEWP2H8zkNK5fZzhmCePZVpEb0achKNPhkYNnnULACozqTIlX36vw28VmdHEL7RjbovoVczG9Jp6pOjqlsjB9S6iKXLBzUMYnFuK70h5LYGO0EKFaYinVjp7NTqAz4aKo4) <br>
 ## Lodestones
 A network of teleportation platforms that all link to each other. **Right Clicking** on one will open up a GUI that lists all the active lodestones.
+Lodestones may be [crafted](https://github.com/Explodncheez/server/wiki/Crafting-Recipes) by surrounding a Diamond Block with 8 Gold Blocks.
 
 **Left Clicking** an icon in the GUI will teleport you to that lodestone. <br> **Right Clicking** an icon in the GUI will, if you own the lodestone, open up the Settings menu.
 
