@@ -9,6 +9,8 @@
 `/nick off` | Clears your nickname.
 `/whois [nick/user]` | Tells you the username and nickname of the person.
 `/filter` | Toggles chat filter.
+`/owo` | Toggles OwO filter.
+`/shrug` | Sends the shrug text emoji in chat.
 `/safedeposit` | Opens your Safe Deposit box.
 `/coords` | Says your current coordinates in chat.
 `/rename [text]` | Renames currently held item at the cost of 1 level. Free if holding a [Magic Chisel](https://github.com/Explodncheez/server/wiki/Loot-Chests). No color codes allowed.
