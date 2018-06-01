@@ -2,7 +2,7 @@
 * [Timeline and General Changes](https://github.com/Explodncheez/server/wiki)
 
 ## Mechanics
-* [[Crafting Recipes](https://github.com/Explodncheez/server/wiki/Crafting-Recipes)
+* [Crafting Recipes](https://github.com/Explodncheez/server/wiki/Crafting-Recipes)
 * [Commands](https://github.com/Explodncheez/server/wiki/Commands)
 * **Loot Chests**
   * [Overview](https://github.com/Explodncheez/server/wiki/Loot-Chests)
@@ -21,12 +21,12 @@
 * [Lodestones](https://github.com/Explodncheez/server/wiki/Lodestones)
 * [Stew Pots](https://github.com/Explodncheez/server/wiki/Stew-Pots)
 * [Power Tools](https://github.com/Explodncheez/server/wiki/Power-Tools)
-* Quests
+* **Quests**
   * [Overview](https://github.com/Explodncheez/server/wiki/Quests)
   * [Rewards](https://github.com/Explodncheez/server/wiki/Quest-Rewards)
-* Bosses
+* **Bosses**
   * [Overview](https://github.com/Explodncheez/server/wiki/Bosses)
-  * Boss List
+  * **Boss List**
     * [Gravekeeper](https://github.com/Explodncheez/server/wiki/Gravekeeper)
     * [Arachnis Deathicus](https://github.com/Explodncheez/server/wiki/Arachnis-Deathicus)
     * [Bomb Voyage](https://github.com/Explodncheez/server/wiki/Bomb-Voyage)
@@ -47,13 +47,13 @@
   * [Biomes List](https://github.com/Explodncheez/server/wiki/Shadow-Realm-Biomes)
   * [Augmenting Guide](https://github.com/Explodncheez/server/wiki/Augments-Guide)
   * [Augment and Scrap List](https://github.com/Explodncheez/server/wiki/Augment-and-Scrap-List)
-* Mob Arena
+* **Mob Arena**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-Overview)
   * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-Overview)
-* Mob Arena J
+* **Mob Arena J (John Cena)**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-J-Overview)
   * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-J-Rewards)
-* Mob Arena V
+* **Mob Arena V (Vorag'oh)**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-V)
   * [Phase Breakdown](https://github.com/Explodncheez/server/wiki/Mob-Arena-V-Guide)
   * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-V-Rewards)
