@@ -1,5 +1,4 @@
-[] = required field
-<> = optional field
+`[]` = required field <br> `<>` = optional field
 
 ## General Commands
 | Command | What it Does |
