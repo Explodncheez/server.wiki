@@ -56,6 +56,7 @@
 
 ## Mob Arena
 **Available arenas:** 1, 2, 3, 4, 5, j, v
+
 | Command | What it Does |
 | :---: | --- |
 `/ma join [char]` | Joins the specified Mob Arena.
@@ -64,6 +65,7 @@
 
 ## Hide and Seek
 **Available arenas:** 1, 2, 3
+
 | Command | What it Does |
 | :---: | --- |
 `/hns join` | Teleports you to the Hide and Seek lobby.
@@ -72,6 +74,7 @@
 
 ## Super Punch Bows
 **Available arenas:** 1, 2, 3
+
 | Command | What it Does |
 | :---: | --- |
 `/spb join [char]` | Joins the specified SPB arena.
