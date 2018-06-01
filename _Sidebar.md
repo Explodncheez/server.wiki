@@ -1,6 +1,19 @@
 ## Home
 * Timeline and General Changes
 
+## Mechanics
+* Crafting Recipes
+* Commands
+* Loot Chests
+  * Where to Find Special Loot
+  * Animal Masks
+  * Diamonder Equipment
+  * Defenders
+  * Spirit Shields
+  * Perfect Gems
+  * Legendary Treasures
+* Safe Deposit
+
 ## Content
 * Land Claiming
 * Lodestones
@@ -26,16 +39,3 @@
 * Mob Arena V
   * Overview
   * Rewards
-
-## Mechanics
-* Crafting Recipes
-* Commands
-* Loot Chests
-  * Where to Find Special Loot
-  * Animal Masks
-  * Diamonder Equipment
-  * Defenders
-  * Spirit Shields
-  * Perfect Gems
-  * Legendary Treasures
-* Safe Deposit
