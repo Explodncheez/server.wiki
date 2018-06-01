@@ -1,4 +1,4 @@
-| Recipe | Item |
+| Crafting Recipe | Item |
 | --- | --- |
 | ![](https://lh6.googleusercontent.com/OD3JVrU43k5brmWSm83DeuxHbjuSePWkuwnBVo-9o4DWiOeKJEXo5cGbUttDsk0iHBD-3SPOZ9sGua0UhPFaNDGxmJsZKZ5lBb_cNLWQBSGwsr6na00RdWBtYW2UEI3odRLSMLgC) | **Teleport Tablet (Inactive)** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 8 x Gold Ingot <br> Right click to write your current location to the tablet, turning it to the Active version. Right clicking it again Teleports you to the saved location, consuming the item. |
 | ![](https://lh3.googleusercontent.com/vOD4uXeY60LHbRevC54Wh7Gx5hEB4W1dd_6IGgTac0kmlQ78VYrMBtzG4SbnTWogRHq9qx1Zk-Yhpld-aONEh0vW4_z_R15jz3028GaP7rktLmVqSPV4QklcTXVeTzq6nzxJpCG5) | **Teleport Tablet Copy** <br> &nbsp;&nbsp;&nbsp;&nbsp;• Teleport Tablet (Active) <br> &nbsp;&nbsp;&nbsp;&nbsp;• (1-8) x Teleport Tablet (Inactive) <br> Makes up to 8 copies of a teleport tablet. |
@@ -34,3 +34,18 @@
 | ![](https://lh3.googleusercontent.com/ioIdktQ-Z58MRYqKq2CMAlCXzG1E1mpQvr0DZeUnayagFdemQS673wrFjDtz6vftFCdODxxgmDywnr0dExMeXsDgNvh0h6aYmxjJILWbnVXQ5SEHhEDqkQ7jO1BoTxqh2_5erSho) | **Potion Flask** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 7 x Dark Glass <br> Holds up to 8 doses of a potion for compact storage. |
 | ![](https://lh3.googleusercontent.com/xwT0OAj05c4UQdiFCHpv3uM7MXSJ9VaQd9ifYusQkefIwGXuOCzvp7xbvHyvplMx84v1-YkZn87RZzu1eeelwNzFO9utanbslzO4j-jNx1XQMNWiWNI8SAymDutqz6PFGtP_faOu) | **Fill Potion Flask** <br> &nbsp;&nbsp;&nbsp;&nbsp;• (1-8) x Identical Potions <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Potion Flask <br> Fills the flask with a number of potions. The flask cannot be recovered after it is filled. |
 | ![](https://lh4.googleusercontent.com/MJUcP-MHL6cgGd6-MK_IaWkAZ7N7lsQFPisng-5Kcivx6IA7ZelkZyV2FZD-a8BJ534nCyD0OY84X7Q08kYTGmYZe-2Rfz2zrPtnlGWMC655CeFVYvPTbcstZ2m0o5wETlDDUTOG) | **Blessed Spirit Shield** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Spirit Shield <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Holy Elixir <br> Increases the stats of the normal Spirit Shield. <br> See [SPIRIT SHIELDS](https://github.com/Explodncheez/server/wiki/Spirit-Shields) | **Upgrade Spirit Shield** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Blessed Spirit Shield <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Sigil <br> Increases the stats of the Blessed Spirit Shield and adds a special effect. <br> See [SPIRIT SHIELDS](https://github.com/Explodncheez/server/wiki/Spirit-Shields). |
+| ![](https://lh5.googleusercontent.com/pMWR0C-4y3WW0Khw79A-y7DxNDcxfvzDYk8xkgKS14tPDpmFLwoyCog6v7mmczjjE3DHKFAaT4CE-75OA-c5ngFKvlkBfgIk5zSI0GCtqpHp6IUfdAeoyrSRmDld_vWsUeMcKXiR) | **Upgrade Spirit Shield** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Blessed Spirit Shield <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Sigil <br> Increases the stats of the Blessed Spirit Shield and adds a special effect. <br> See [SPIRIT SHIELDS](https://github.com/Explodncheez/server/wiki/Spirit-Shields). |
+
+
+| Furnace Recipe | Item |
+| --- | --- |
+| ![](https://lh4.googleusercontent.com/MoH2e9Rc-45Fu266SvQ_mpqyHl52P-XwfuJC_ynDT3odN-ZjXFmNQLCP-jdr3mt9NukWBjtLPfMVO5M483oLN6kd6n7bbmBd53m7sU-9Q2iInypY511besofO-Mp0xLPLOlZxBH_) | **Dark Glass** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Dark Sand <br> Used to craft Potion Flasks. |
+| ![](https://lh6.googleusercontent.com/ErW23vjJyGx_fXM6GKvZHwToeoiHEMR0VRFkDethSz1eL2wSLU403kGR_ocR81HaJapIc8edDzgBEOxkf9aQQ_kqYuNgz_jWGTFHcXgXlzgXirjp1lqry74Hbj1-mUUdUkwVBhMq) | **Diamond Dust** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Diamond Tool / Armor |
+| ![](https://lh6.googleusercontent.com/2BUSM1np3VLQeZWuP_TxGY2wKVYsnmukCOzvPwjIlKOfY6yZCK_fJRZRiszS2FOrCt0zXZnmFS4OLPmUcokKLRZahgR6D1IKgwVEaVwLN5-8HFoMqIkvQL1QZADOXUymUjT89_If) | **Melt Horse Armor** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Horse Armor |
+
+
+| Brewing Recipe | Item |
+| --- | --- |
+| ![](https://lh5.googleusercontent.com/8S8R1KcgX2P-TbzhTivZWF4fTqATV5aRBJSsFkuvLSSFcF8Zw_0txq6Ofr2mkDf4Mm4rQ5l65lqUtPN3nVWjaGQam6IMzLJLhSDuI2VfgLzxSFqhjqQf7ocZECXO1n3sQKRuKWCX) | **Coffee** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Cocoa Bean <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Bottle of Water <br> When consumed, provides: <br> Speed II (00:16) | Haste II (00:16) <br> Can be made into Splash and Lingering variants. |
+| ![](https://lh5.googleusercontent.com/OjzOqdzKFfyGZU2R7KMoGtKTvZOlR6CzKFc2lLMLRNFOtSeMId0YiaAwd7tKCZ-C5Wi02baQjpOK-8B-YepxXh6r6RcCW_2C8w9WauoQlAdD2UYINjSplFi9RYToHNHoVKtGUilI) | **Bone Hurting Juice** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Potion of Harming <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Bone <br> Instantly kills you upon consumption. <br> Your last words will be “oww oof my booones”. <br> Cannot be Splash-ified. |
+| ![](https://lh5.googleusercontent.com/ib3VMxoLObChBVW5y2r2eyN_qnhDAnOv8ADmJu6Dj3H0sjK_EEAsGEZ1wJOsPLo9rVNL0GP9vnmX5HMuwgATQh-mZHuiDuLEMdei7WWfxPBYPLSp-O4-Q2QTFquAoY7cAadbInUD) | **Bleach** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Water <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Poisonous Potato <br> When consumed, inflicts: <br> Nausea III (1:00) | Poison IV (1:00) <br> Can be made into Splash and Lingering variants. |
