@@ -4,9 +4,9 @@
 
 | Time after Season Start | Event |
 | :---: | --- |
-| 1 week | Nether is accessible |
-| 3 weeks | Shadow Realm is accessible (see [SHADOW REALM](https://github.com/Explodncheez/server/wiki/Shadow-Realm)) |
-| 4 weeks | Mementos can be withdrawn (see [SAFE DEPOSIT](https://github.com/Explodncheez/server/wiki/Safe-Deposit)) |
+| 1 week | Nether becomes accessible |
+| 3 weeks | [Shadow Realm](https://github.com/Explodncheez/server/wiki/Shadow-Realm) becomes accessible |
+| 4 weeks | Mementos can be withdrawn from [Safe Deposit](https://github.com/Explodncheez/server/wiki/Safe-Deposit) |
 | 8 weeks | The End is accessible |
 
 | Other quick changes |
