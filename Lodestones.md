@@ -7,7 +7,7 @@ Lodestones may be [crafted](https://github.com/Explodncheez/server/wiki/Crafting
 
 ### Settings Menu Options:
 | Option | Description |
-| --- | --- |
+| :---: | --- |
 Change Icon | Opens a text input to change the lodestone’s icon. Format “ITEM:DATA”.
 Hide Coords | Toggles the option to hide the lodestone’s coordinates when displayed in the lodestone menu.
 Add Password | Non-added players must type in a password to teleport to the lodestone. To remove the password, leave the password slot blank and click submit.
