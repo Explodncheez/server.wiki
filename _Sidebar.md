@@ -10,6 +10,7 @@
   * [Animal Masks](https://github.com/Explodncheez/server/wiki/Animal-Masks)
   * [Diamonder Equipment](https://github.com/Explodncheez/server/wiki/Diamonder-Equipment)
   * [Defenders](https://github.com/Explodncheez/server/wiki/Defenders)
+  * [Armored Elytra](https://github.com/Explodncheez/server/wiki/Armored-Elytra)
   * [Spirit Shields](https://github.com/Explodncheez/server/wiki/Spirit-Shields)
   * [Perfect Gems](https://github.com/Explodncheez/server/wiki/Perfect-Gems)
   * [Legendary Treasures](https://github.com/Explodncheez/server/wiki/Legendary-Treasures)
