@@ -1,1 +1,11 @@
-.
+Perfect Gems are gems that can be attached to tools and weapons to grant special effects. Gems may be upgraded by combining 3 gems of the same type.
+
+## Attaching and Removing
+![](https://lh3.googleusercontent.com/lCODmA8YgJutC8oByQHGlxo0Mx14rjZZI7iKiFjfFEqcpujF3pt6M0qxgHF54XbJj06TH6-O6y1qrKOG7rcuoDDf7BIaEAr9HDsa0boax5A8dXs_KFKkhIvdCKJVDn7pMX5UAxGN) **Magic Chisels** are used to attached Perfect Gems to tools and weapons. <br>
+They are found in [Blacksmith chests](https://github.com/Explodncheez/server/wiki/Loot-Chests) at a rate of 1/30, and has 3 charges initially.
+
+| Action | Description | Charge Cost |
+| --- | --- | --- |
+Attach Gem | Attach a perfect gem to a tool or weapon. | 1 charge
+Remove Gem | Remove a perfect gem from a tool or weapon. <br> Refunds the gem. | **Lvl 1 Gem:** 1 charge <br> **Lvl 2 Gem:** 2 charges <br> **Lvl 3 Gem:** 4 charges <br> **Lvl 4 Gem:** 8 charges <br> **Lvl 5 Gem:** 16 charges
+Rename Item | Use of the _/rename_ command is free while <br> holding a Magic Chisel. | 0 charges
