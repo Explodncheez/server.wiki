@@ -25,7 +25,7 @@ Basically, this system **INCREASES** your chances of finding a Legendary Treasur
 Item descriptions are written by the discoverer!
 
 | Icon | Name | Description |
-| :----: | :---: | ----------- |
+| :----: | :---: | :---------: |
 | ![](https://lh4.googleusercontent.com/xkdhH21_FkdOSdTvcecJBQ68ReWoqdNAaK93cLwChLyXUL4V5c4yF_1ScXhbAuxW9IAHHQiVF2XCCK6GzPyhKTWWXiu5GipFqMLRiPJXZQUvSYKNRYXP0uAo-7COJrRjCJh_HANR) | **La Chancla** | **Discovered by:** Fennec <br> *These boots can be thrown with explosive force, dealing massive damage.* |
 | ![](https://lh3.googleusercontent.com/qauWab6BmBCNbHd4LIBEfHKkxDZGGBQ-5ctuT3YHtbeVoKiR9x-ms4OHUmhwbqV_4MrWrTv-xDpCeEi9MAH8ksMNcLY4H6SigIN7XKgYGvWhiIce7HOJiMtaOPz6sDuAJtS-H5_M) | **Zeus's Lucky Pebble** | **Discovered by:** Fennec <br> *This small rock, when used to kill something, causes plentiful amounts of loot to appear. Allows user to summon lightning in rain or a lightning storm.* |
 | ![](https://lh3.googleusercontent.com/nM9pEmoqz0sv89vFQPKhT6DscD0TgU35LlQ_E1Q-t-Fa-CM5oJ-SJyC-PxZaT84jeMEswqQZrA-m9eQ-GNDdXcJ2tgMOnKYq7bhSCWjqI3ZR8pUZHVhcxHwNAxl4WdGs6Sow_a-G) | **Gat** | **Discovered by:** Fennec <br> *This fabulous hat shifts through the different colors of the rainbow. When worn, it makes the wearer run faster.* |
