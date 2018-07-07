@@ -1,4 +1,4 @@
-Perfect Gems are gems that can be attached to tools and weapons to grant special effects. Gems may be upgraded by combining 3 gems of the same type.
+Perfect Gems are gems that can be attached to tools and weapons to grant special effects. Gems are found in Nether loot chests (except for Hearts of Ice, which are found in Igloo chests), and may be upgraded by combining 3 gems of the same type.
 
 ## Gem Types
 | Icon | Name | Effects |
