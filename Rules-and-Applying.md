@@ -1,7 +1,7 @@
 ## Common questions about joining our community!
 
 ### How do I apply?
-Fill out the Google document found here.
+Fill out the Google document found [here](https://docs.google.com/forms/d/12hm7rGPr1KNH5K-dqT0AaysrvJfyH9xS9oS8yUjSRt8).
 
 ### I have a friend that wants to join!
 Talk to a mod or admin! They don't have to fill out the application if you're inviting them.
