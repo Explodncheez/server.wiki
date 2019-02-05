@@ -1,0 +1,28 @@
+## Common questions about joining our community!
+
+### How do I apply?
+Fill out the Google document found here.
+
+### I have a friend that wants to join!
+Talk to a mod or admin! They don't have to fill out the application if you're inviting them.
+
+### When will I hear back about my application?
+Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
+
+### What are the rules?
+There are no strict rules. Strict rules invite devious individuals to do bad things and then try to find loopholes within the rules to excuse those bad things.
+A loose set of "rules" are as follows:
+* **Don't be a douche.**
+* Listen to staff - they're staff for a reason.
+* Don't RP in the server discord.
+
+Don't be a douche should be common sense. However, just in case, these are some (NOT ALL) of the things that "don't be a douche" entails:
+1. No griefing, "trolling," stealing, etc. Just because a house or a chest isn't claimed DOESN'T MEAN you can take what you want.
+2. If you "troll" someone and they don't take it well, doesn't matter if it was meant to be a joke or not - you're still responsible.
+3. Refrain from elaborating on touchy or dark topics, such as religion or venting, unless you are absolutely sure everyone is okay with it. As the latter part is very unlikely in text channels, this would only be possible in voice chat.
+Conflicts are handled on a case-by-case basis. Intentionally being an asshole will instantly get you banned, no warnings, no appeals. We don't tolerate assholes.
+
+### What are some community norms?
+* We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
+* Build as many memes as possible. Combine them. Make T-posing Sans statues. Put a huge OWO in the sky.
+* Warm, don't roast. E.g. "Woah, that's so cool!" | "Yeah, like you" | "Ooooooo"
