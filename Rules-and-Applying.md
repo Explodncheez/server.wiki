@@ -25,4 +25,3 @@ Conflicts are handled on a case-by-case basis. Intentionally being an asshole wi
 ### What are some community norms?
 * We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
 * Build as many memes as possible. Combine them. Make T-posing Sans statues. Put a huge OWO in the sky.
-* Warm, don't roast. E.g. "Woah, that's so cool!" | "Yeah, like you" | "Ooooooo"
