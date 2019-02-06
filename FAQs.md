@@ -3,14 +3,23 @@
 ### How do I apply?
 Fill out the Google Form found [here](https://docs.google.com/forms/d/12hm7rGPr1KNH5K-dqT0AaysrvJfyH9xS9oS8yUjSRt8).
 
+### Are there any requirements to applying?
+You must have a Java Minecraft account. That's really about it.
+
+### What do you look for in applications?
+We want to see if you'd be a good fit in our community. I promise we're not super strict, but we do want to see that you're a decent human being.
+
 ### I have a friend that wants to join!
 Talk to a mod or admin! They don't have to fill out the application if you're inviting them.
 
 ### When will I hear back about my application?
 Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
 
+### What happens after I get accepted?
+If you're accepted, we will contact you asking for information such as your Discord tag (if you have Discord) and Minecraft username. If applicable, you'll receive a Discord invite link and be added to the whitelist when the new season starts.
+
 ### Is the server, like, super PC and like, super strict about it and stuff?
-If you are asking this question, you should carefully read the rules at the bottom of this page, and perhaps reconsider sending in an application......
+If you are asking this question, you should carefully read the rules at the bottom of this page, and perhaps reconsider sending in an application...... A good rule of thumbs - if I say _"safe space"_ and you cringe, this is definitely not the right place for you.
 
 ### What are some community norms?
 * We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
