@@ -7,7 +7,7 @@ Fill out the Google Form found [here](https://docs.google.com/forms/d/e/1FAIpQLS
 You must have a Java Minecraft account. That's really about it.
 
 ### What do you look for in applications?
-We want to see if you'd be a good fit in our community. I promise we're not super strict, but we do want to see that you're a decent human being.
+I promise we're not super strict, but we do want to see that you're a decent human being and won't come in just to cause trouble and wreck everything for everyone else.
 
 ### I have a friend that wants to join!
 Talk to a mod or admin! They don't have to fill out the application if you're inviting them.
