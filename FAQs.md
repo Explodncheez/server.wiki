@@ -9,12 +9,23 @@ Talk to a mod or admin! They don't have to fill out the application if you're in
 ### When will I hear back about my application?
 Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
 
+### Is the server, like, super PC and super strict about it and stuff?
+If you are asking this question, you should carefully read the question located above this one and perhaps reconsider sending in an application......
+
+### What are some community norms?
+* We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
+* Build as many memes as possible. Combine them. Make T-posing Sans statues. Put a huge OWO in the sky.
+* Our average age is around 19-20. ~~Our average mental age is up for debate.~~
 
 
 ***
 
 
 # Server Stuff
+
+### What is a "Season"?
+Each Season is a timeframe, usually 2-3 months, where everyone plays on a map. When a season ends, the entire map will be reset and all player items will be deleted (except for limited ones saved in the [Safe Deposit Box](https://github.com/Explodncheez/server/wiki/Safe-Deposit)).
+New Seasons are also times when most of the recruitment happens, large updates can be implemented, and everyone can get a fresh start on equal footing. Because we are a relatively tight-knit community, it's not always the best experience trying to start from scratch while everyone already has enchanted diamond armor!
 
 ### What are the rules?
 There are no strict rules. Strict rules invite devious individuals to do bad things and then try to find loopholes within the rules to excuse those bad things. We understand that this puts a lot of the judicial emphasis on staff judgement, but we have found that having good staff members causes less problems than an inflexible set of rules.
@@ -30,11 +41,3 @@ Don't be a douche should be common sense. However, just in case, these are some 
 3. If you "troll" someone and they don't take it well, doesn't matter if it was meant to be a joke or not - you're still responsible.
 4. Refrain from elaborating on touchy or dark topics, such as religion or venting, unless you are absolutely sure everyone is okay with it. As the latter part is very unlikely in text channels, this would only be possible in voice chat.
 Conflicts are handled on a case-by-case basis. Intentionally being an asshole will instantly get you banned, no warnings, no appeals. We don't tolerate assholes.
-
-### Is the server, like, super PC and super strict about it and stuff?
-If you are asking this question, you should carefully read the question located above this one and perhaps reconsider sending in an application......
-
-### What are some community norms?
-* We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
-* Build as many memes as possible. Combine them. Make T-posing Sans statues. Put a huge OWO in the sky.
-* Our average age is around 19-20. ~~Our average mental age is up for debate.~~
