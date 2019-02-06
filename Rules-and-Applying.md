@@ -19,8 +19,9 @@ A loose set of "rules" are as follows:
 
 Don't be a douche should be common sense. However, just in case, these are some (NOT ALL) of the things that "don't be a douche" entails:
 1. No griefing, "trolling," stealing, etc. Just because a house or a chest isn't claimed DOESN'T MEAN you can take what you want.
-2. If you "troll" someone and they don't take it well, doesn't matter if it was meant to be a joke or not - you're still responsible.
-3. Refrain from elaborating on touchy or dark topics, such as religion or venting, unless you are absolutely sure everyone is okay with it. As the latter part is very unlikely in text channels, this would only be possible in voice chat.
+2. "It's just a joke bro" DOES NOT EXCUSE THE EFFECTS OF YOUR ACTIONS. EVER.
+3. If you "troll" someone and they don't take it well, doesn't matter if it was meant to be a joke or not - you're still responsible.
+4. Refrain from elaborating on touchy or dark topics, such as religion or venting, unless you are absolutely sure everyone is okay with it. As the latter part is very unlikely in text channels, this would only be possible in voice chat.
 Conflicts are handled on a case-by-case basis. Intentionally being an asshole will instantly get you banned, no warnings, no appeals. We don't tolerate assholes.
 
 ### Is the server, like, super PC and super strict about it?
