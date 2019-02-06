@@ -25,7 +25,7 @@ Don't be a douche should be common sense. However, just in case, these are some 
 Conflicts are handled on a case-by-case basis. Intentionally being an asshole will instantly get you banned, no warnings, no appeals. We don't tolerate assholes.
 
 ### Is the server, like, super PC and super strict about it?
-If you are asking this question, you should carefully read the question above and perhaps reconsider applying...
+If you are asking this question, you should carefully read the question located above this one and perhaps reconsider sending in an application......
 
 ### What are some community norms?
 * We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
