@@ -10,7 +10,7 @@ Talk to a mod or admin! They don't have to fill out the application if you're in
 Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
 
 ### What are the rules?
-There are no strict rules. Strict rules invite devious individuals to do bad things and then try to find loopholes within the rules to excuse those bad things.
+There are no strict rules. Strict rules invite devious individuals to do bad things and then try to find loopholes within the rules to excuse those bad things. We understand that this puts a lot of the judicial emphasis on staff judgement, but we have found that having good staff members causes less problems than an inflexible set of rules.
 A loose set of "rules" are as follows:
 * **Don't be a douche.**
 * Listen to staff - they're staff for a reason.
@@ -21,6 +21,9 @@ Don't be a douche should be common sense. However, just in case, these are some 
 2. If you "troll" someone and they don't take it well, doesn't matter if it was meant to be a joke or not - you're still responsible.
 3. Refrain from elaborating on touchy or dark topics, such as religion or venting, unless you are absolutely sure everyone is okay with it. As the latter part is very unlikely in text channels, this would only be possible in voice chat.
 Conflicts are handled on a case-by-case basis. Intentionally being an asshole will instantly get you banned, no warnings, no appeals. We don't tolerate assholes.
+
+### Is the server PC?
+If you are asking this question, you should carefully read the question above and perhaps reconsider applying...
 
 ### What are some community norms?
 * We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
