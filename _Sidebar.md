@@ -1,6 +1,6 @@
 ## Home
 * [Timeline and General Changes](https://github.com/Explodncheez/server/wiki)
-* [FAQs](https://github.com/Explodncheez/server/wiki/Rules-and-Applying)
+* [FAQs](https://github.com/Explodncheez/server/wiki/FAQs)
 
 ## Mechanics
 * [Crafting Recipes](https://github.com/Explodncheez/server/wiki/Crafting-Recipes)
