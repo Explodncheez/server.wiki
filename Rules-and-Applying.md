@@ -15,6 +15,7 @@ A loose set of "rules" are as follows:
 * **Don't be a douche.**
 * Listen to staff - they're staff for a reason.
 * Don't RP in the server discord.
+* Keep it PG-17. Swearing is fine, but absolutely no NSFW - we have minors (miners too).
 
 Don't be a douche should be common sense. However, just in case, these are some (NOT ALL) of the things that "don't be a douche" entails:
 1. No griefing, "trolling," stealing, etc. Just because a house or a chest isn't claimed DOESN'T MEAN you can take what you want.
@@ -22,7 +23,7 @@ Don't be a douche should be common sense. However, just in case, these are some 
 3. Refrain from elaborating on touchy or dark topics, such as religion or venting, unless you are absolutely sure everyone is okay with it. As the latter part is very unlikely in text channels, this would only be possible in voice chat.
 Conflicts are handled on a case-by-case basis. Intentionally being an asshole will instantly get you banned, no warnings, no appeals. We don't tolerate assholes.
 
-### Is the server PC?
+### Is the server, like, super PC and super strict about it?
 If you are asking this question, you should carefully read the question above and perhaps reconsider applying...
 
 ### What are some community norms?
