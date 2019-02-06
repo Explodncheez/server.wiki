@@ -1,7 +1,7 @@
 # Applying
 
 ### How do I apply?
-Fill out the Google Form found [here](https://docs.google.com/forms/d/12hm7rGPr1KNH5K-dqT0AaysrvJfyH9xS9oS8yUjSRt8).
+Fill out the Google Form found [here](https://docs.google.com/forms/d/e/1FAIpQLSdKwlOnPj3Gox-OZNEPnk5j_M4EnZOO-5vxxFeAln0J-Qn82g/viewform).
 
 ### Are there any requirements to applying?
 You must have a Java Minecraft account. That's really about it.
