@@ -9,8 +9,8 @@ Talk to a mod or admin! They don't have to fill out the application if you're in
 ### When will I hear back about my application?
 Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
 
-### Is the server, like, super PC and super strict about it and stuff?
-If you are asking this question, you should carefully read the question located above this one and perhaps reconsider sending in an application......
+### Is the server, like, super PC and like, super strict about it and stuff?
+If you are asking this question, you should carefully read the rules at the bottom of this page, and perhaps reconsider sending in an application......
 
 ### What are some community norms?
 * We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
