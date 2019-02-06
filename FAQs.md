@@ -24,8 +24,7 @@ If you are asking this question, you should carefully read the question located 
 # Server Stuff
 
 ### What is a "Season"?
-Each Season is a timeframe, usually 2-3 months, where everyone plays on a map. When a season ends, the entire map will be reset and all player items will be deleted (except for limited ones saved in the [Safe Deposit Box](https://github.com/Explodncheez/server/wiki/Safe-Deposit)).
-New Seasons are also times when most of the recruitment happens, large updates can be implemented, and everyone can get a fresh start on equal footing. Because we are a relatively tight-knit community, it's not always the best experience trying to start from scratch while everyone already has enchanted diamond armor!
+Each Season is a timeframe, usually 2-3 months, where everyone plays on a map. When a season ends, the entire map will be reset and all player items will be deleted (except for limited ones saved in the [Safe Deposit Box](https://github.com/Explodncheez/server/wiki/Safe-Deposit)). <br> New Seasons are also times when most of the recruitment happens, large updates can be implemented, and everyone can get a fresh start on equal footing. Because we are a relatively tight-knit community, it's not always the best experience trying to start from scratch while everyone already has enchanted diamond armor!
 
 ### What are the rules?
 There are no strict rules. Strict rules invite devious individuals to do bad things and then try to find loopholes within the rules to excuse those bad things. We understand that this puts a lot of the judicial emphasis on staff judgement, but we have found that having good staff members causes less problems than an inflexible set of rules.
