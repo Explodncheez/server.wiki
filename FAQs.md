@@ -41,4 +41,5 @@ Don't be a douche should be common sense. However, just in case, these are some 
 1. No griefing, "trolling," stealing, etc. Just because a house or a chest isn't claimed DOESN'T MEAN you can take what you want.
 2. "It's just a joke bro" DOES NOT EXCUSE THE EFFECTS OF YOUR ACTIONS. EVER.
 3. Refrain from elaborating on touchy or dark topics, such as religion or venting, unless you are absolutely sure everyone is okay with it. As the latter part is very unlikely in text channels, this would only be possible in voice chat.
+
 Conflicts are handled on a case-by-case basis. Intentionally being an asshole will instantly get you banned, no warnings, no appeals. We don't tolerate assholes.
