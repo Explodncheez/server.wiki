@@ -1,4 +1,4 @@
-## Common questions about joining our community!
+# Applying
 
 ### How do I apply?
 Fill out the Google document found [here](https://docs.google.com/forms/d/12hm7rGPr1KNH5K-dqT0AaysrvJfyH9xS9oS8yUjSRt8).
@@ -8,6 +8,8 @@ Talk to a mod or admin! They don't have to fill out the application if you're in
 
 ### When will I hear back about my application?
 Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
+
+# Server Stuff
 
 ### What are the rules?
 There are no strict rules. Strict rules invite devious individuals to do bad things and then try to find loopholes within the rules to excuse those bad things. We understand that this puts a lot of the judicial emphasis on staff judgement, but we have found that having good staff members causes less problems than an inflexible set of rules.
