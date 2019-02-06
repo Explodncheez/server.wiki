@@ -9,6 +9,9 @@ Talk to a mod or admin! They don't have to fill out the application if you're in
 ### When will I hear back about my application?
 Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
 
+
+
+
 # Server Stuff
 
 ### What are the rules?
