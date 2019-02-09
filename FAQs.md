@@ -23,8 +23,10 @@ If you are asking this question, you should carefully read the rules at the bott
 
 ### What are some community norms?
 * We are very voice chat heavy! You don't have to talk if you don't want to, but know that we gather in voice channels quite a lot, especially when gaming.
+* We have historically been most active around the hours of 8 PM EST - 2 AM EST.
+* We consist of a core of about 10-15 very active players and a few more that join occasionally.
 * Build as many memes as possible. Combine them. Make T-posing Sans statues. Put a huge OWO in the sky.
-* Our average age is around 19-20. ~~Our average mental age is up for debate.~~
+* Our average age is around 20.
 
 
 ***
