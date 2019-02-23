@@ -20,6 +20,7 @@ Can make noises when worn, by Right Clicking while Sneaking. All but the Creeper
 |   | Cat Mask  | Meow  | Purr  |
 |   | Wolf Mask  | Awoo  | Bork  |
 |   | Sheep Mask  | Baa  |   |
+
 *Stabby mask also allows the wearer to throw swords with Right Click.
   Swords that are both enchanted and renamed cannot be thrown.
 † Bocky mask also allows the wearer to eat grass by Sneak + Right Clicking.
