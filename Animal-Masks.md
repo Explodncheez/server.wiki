@@ -11,19 +11,17 @@ Can make noises when worn, by Right Clicking while Sneaking. All but the Creeper
 
 |   |  Name | Facing Upwards  |  Facing Downwards |
 |---|---|---|---|
-|   |  Villager Mask | Villager "hurr"  | Villager "aha!"  |
-|   |  Stabby Mask* | Ungodly screech  |   |
-|   |  Bocky Mask† | Baa  |   |
-|   | Dragon Head  |  Growl |   |
-|   |  Creeper Head |  BOOM |  Hiss |
-|   |  Cow Mask | Moo  |   |
-|   | Cat Mask  | Meow  | Purr  |
-|   | Wolf Mask  | Awoo  | Bork  |
-|   | Sheep Mask  | Baa  |   |
+| ![](https://lh5.googleusercontent.com/4loH_NLpoCSzfXUxPkvWmfopBQCKs9IA3D7tNS4gKRFfymclCRsXS3uhd90YM9FfzUk1OdxkbZjMI-GS2AuH9xctXO6Z7gV23d_I0Pg)  |  Villager Mask | Villager "hurr"  | Villager "aha!"  |
+| ![](https://lh4.googleusercontent.com/qVHJ1gBmIvP84AaTEK53na5QiTzJ79MXIAvWwkzD-ngzfFEXeMsKNYiecudmwgly7PUTker1lw0UZpl0JsCbaMi-lqYoba1eaLehqAk)  |  Stabby Mask* | Ungodly screech  |   |
+| ![](https://lh4.googleusercontent.com/4u_hJ_eyDRudK6jtRtgqxRwoirZPPvJsdWgtd-PErZcWuH3NuYH_S2Plsx56ndnc2A-k5BICRd6-UAWRS9A-kxcLZBcO9tBmPXjYCzY)  |  Bocky Mask† | Baa  |   |
+| ![](https://lh5.googleusercontent.com/I6HvCXUbYybK1_7GVCYbw2MvYcrAWAkk9EvwxH3KTC6zqDEhnnz3guqb3VIRCPKuKZruM3bWvmcQkEq0KpmTLr5rABl9NMymP1xRJT4)  | Dragon Head  |  Growl |   |
+| ![](https://lh3.googleusercontent.com/m8-Me7YGyBU56_1xHJeAqL2KecjveIbvB81DwpDNJVRy4FyPjopJOfZSedlcvjRkyNyA1KZXlrI7P9m1OwqTQsF25Mrz901Ysg0IKyw)  |  Creeper Head |  BOOM |  Hiss |
+| ![](https://lh5.googleusercontent.com/Y3RNTTJlNLXNS1X9ZMKp1inv8wFlLOAuNioH12uRkl2IV4rrCGc1xJRtS741bxvtSkB0OJ0OzJLXZLZxspkem0n-q2OGKt52tIxWvYU)  |  Cow Mask | Moo  |   |
+| ![](https://lh5.googleusercontent.com/fWAMMI866UoY_-t--zj-3ucUb8CC8fDxwbCKbIT0iZhUkRZf_G02v4HIIdl7A-Whha59HE3debmQh7252dru8X2eEf1YFo3yLi-_0J-QluzTHmYQYG6t5DEWoecc8V7tQvcVjbIS)  | Cat Mask  | Meow  | Purr  |
+| ![](https://lh3.googleusercontent.com/lrA9I2LXdokqaeEGPKs-wNJK5dn2R9GXTS2lXej-QZsUyuqJnlWEaZLZTaNknQ-sbGxLKJldYJDXHWNm5Z1xsQZTNKIaVuGOPfpble8)  | Wolf Mask  | Awoo  | Bork  |
+|  ![](https://lh3.googleusercontent.com/6ULbn4I2-u2nlKPakG3vHAGqBTAXXDNiNKN0vogkFjrJLMX-wNyM1eH8nOAJgFs3ao5ZgTeiaKjeTAv7joeizdjr-UXoskKxgx4pIEzSM7MZkTryKnW_AfoaWhmDfbEGWmXZN-PE) | Sheep Mask  | Baa  |   |
 
 *Stabby mask also allows the wearer to throw swords with Right Click.
   Swords that are both enchanted and renamed cannot be thrown.
 
 † Bocky mask also allows the wearer to eat grass by Sneak + Right Clicking.
-
-trivia: images suddenly no working so good boss -sonder
