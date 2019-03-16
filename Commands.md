@@ -56,7 +56,7 @@
 `/claim remove [player] <id>` | Remove a player from the region specified, or your current region if no region ID is provided.
 
 ## Mob Arena
-**Available arenas:** 1, 2, 3, 4, 5, j, v
+**Available arenas:** 1, 2, 3, 4, 5, 6, 7, 8, 9 j, v, b
 
 | Command | What it Does |
 | :---: | --- |
