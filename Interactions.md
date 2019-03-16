@@ -27,7 +27,6 @@ Multiple conditions are evaluated as **OR** statements.
 | Target Selector  | Effect  | Format  |
 |---|---|---|
 | Name  | Targets by a specific name.  | **[NAME]**, or if the name has spaces,<br>**“[NAME WITH SPACES]”** (with quotation marks)  |
-| Species  |  Targets by animal’s species. | **[SPECIES]**<br>(_wolf / wolves, cat / cats, parrot / parrots_, etc)
-  |
+| Species  |  Targets by animal’s species. | **[SPECIES]**<br>(_wolf / wolves, cat / cats, parrot / parrots_, etc) |
 | Age  | Targets by baby or adult.  | **[baby or adult]**<br>(things like _puppy, kitten_, etc work too)  |
 | Trait  | Targets by a dog/cat’s traits.  | **[trait:TRAIT]**<br>(eg. _trait:cryomancer_ targets the cryomancer trait)  |
