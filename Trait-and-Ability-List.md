@@ -42,3 +42,48 @@ When bred, pets have a 40% chance of passing down one of their traits. Legendary
 |  Pyrotechnic |Shoots fireballs, with a chance of shooting a ghast fireball.   | ![](https://github.com/Explodncheez/server/blob/master/images/legendaryrarity.PNG?raw=true)  |
 | Cryomancer  | Shoots ice that inflicts Slowness II.  |  ![](https://github.com/Explodncheez/server/blob/master/images/legendaryrarity.PNG?raw=true) |
 | Voltaic  | Shoots electricity that briefly stuns and chains between up to 3 targets within 4 blocks.  | ![](https://github.com/Explodncheez/server/blob/master/images/legendaryrarity.PNG?raw=true)  |
+
+## Ability List
+Each wolf/cat has 2 Ability slots. Abilities can be taught by right clicking on them with an Ability TM. Teaching your pet two of the same ability increases the potency.
+**Ability TMs** can be found in Shadow Realm loot chests at a rate of 1/100.
+To remove an Ability from your wolf or cat, **Sneak and Right Click** on them with an empty hand to open up a menu displaying their Abilities. **Removed abilities are not refunded.**
+
+Abilities come in three categories:
+* **Active:** The ability is only used when the user is locked onto a target.
+* **Passive:** The ability is always “active.”
+* **Hit:** The ability activates each time the user hits something.
+
+Some abilities require a certain trait in order to learn.
+
+
+
+
+itsa work in progress eh
+
+
+
+| **Ability**  | **Lvl** | **Type**  | **Trait<br> Requirement**  | **Description**<br>Parenthesis indicate more than one of the same TM  |
+|---|---|---|---|---|
+| Tackle  |   |   |   |   |
+| Flurry  |   |   |   |   |
+| Gust  |   |   |   |   |
+| Cleave  |   |   |   |   |
+| Signal Beam  |   |   |   |   |
+| Earthquake  |   |   |   |   |
+| Battle Cry  |   |   |   |   |
+| Night Slash  |   |   |   |   |
+| Impale  |   |   |   |   |
+| Quickstep  |   |   |   |   |
+|Life Bond   |   |   |   |   |
+| Healing Orb  |   |   |   |   |
+| Blood Forfeit  |   |   |   |   |
+| Vampyrism  |   |   |   |   |
+| Sanctuary  |   |   |   |   |
+|  Treasure<br>Hunter |   |   |   |   |
+| Icy Wind  |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
