@@ -1,1 +1,1 @@
-.
+After reaching a certain point in a Mob Arena, you will get a Loot Box which has more valuable items when you do better, represented by it's value when hovering over it. Loot Boxes include Trash, Garbage, and on occasion, some dirt. Loot Boxes are also said to rarely contain Trails, supposedly.
