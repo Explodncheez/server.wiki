@@ -1,1 +1,2 @@
-.
+Shiny wolves and cats spawn at a rate of 1/4096. They have the same texture, but emit white sparkles.
+Breeding shiny wolves/cats slightly increases the chance that their offspring will be shiny. This increase stacks additively to the chance increase from the Shimmering Charm (see [CRAFTING](https://github.com/Explodncheez/server/wiki/Crafting-Recipes)).
