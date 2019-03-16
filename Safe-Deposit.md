@@ -1,3 +1,5 @@
+![](https://lh4.googleusercontent.com/f5zgIAPkUBUKuf5Hea-DvG9Eu6LaVeiL7zvLQy30INIIVXIibpDRuhxFMD_b-EGBgP8gi6dbokg04ChTecD_MCyUwRvDXGBLRcnu4toF0s56FYxWsb8KKsWQKZkJUCjZ-pMzofRe)
+
 The only item storage system that’s safe from the seasonal server reset!
 You can open yours with the command _**/safedeposit**_, or _**/sd**_ for short.
 
