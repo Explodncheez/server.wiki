@@ -2,7 +2,8 @@
 
 Spend your quest points (acquired from [QUESTS](https://github.com/Explodncheez/server/wiki/Quests)) on items that you can't get anywhere else! Ideally before they **disappear on new season start.**
 
-**Quest Rewards are as follows:**
+**Quest Rewards are as follows:**  
+**CAUTION: MAGIC PAPER IS UNUSABLE CURRENTLY, AND CANNOT BE PLACED IN THE SAFE DEPOSIT, AVOID BUYING UNTIL FURTHER NOTICE**
 
 | Icon  | Item  |  Description | Cost  |
 |---|---|---|---|
@@ -14,3 +15,5 @@ Spend your quest points (acquired from [QUESTS](https://github.com/Explodncheez/
 | ![](https://github.com/Explodncheez/server/blob/master/images/q6.PNG?raw=true)  | 4 x Magic Paper  |  4 Magic Papers. Allows any image online to be turned into in-game maps. Larger images require more Magic Paper to print | 20  |
 | ![](https://github.com/Explodncheez/server/blob/master/images/q7.PNG?raw=true)  | 25 x Magic Paper | 25 Magic Papers. Allows any image online to be turned into in-game maps. Larger images require more Magic Paper to print  | 100  |
 | ![](https://github.com/Explodncheez/server/blob/master/images/q8.PNG?raw=true)  |  Trails |  Permanently unlocks a trail (/trails) | 50  |
+
+**Tip:** Magic Paper can be spawned and used in creative, test your images there!
