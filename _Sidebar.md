@@ -57,4 +57,4 @@
 * **Mob Arena V (Vorag'oh)**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-V)
   * [Phase Breakdown](https://github.com/Explodncheez/server/wiki/Mob-Arena-V-Guide)
-  * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-V-Rewards)
+  * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-Rewards)
