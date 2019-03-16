@@ -4,5 +4,5 @@ To select a class while in a lobby, click on the sign with the corresponding cla
 Mobs get stronger, faster, and more healthy as the Wave number increases.
 
 ## Rewards
-After reaching a certain point in a Mob Arena, you will get a Loot Box which has more valuable items when you do better, represent by it's value when hovering over it. Loot Boxes include [Trash](https://en.wikipedia.org/wiki/Trash), [Garbage](https://en.wikipedia.org/wiki/Garbage), and on occasion, some dirt. Loot Boxes are also said to rarely contain Trails, supposedly. 
+After reaching a certain point in a Mob Arena, you will get a Loot Box which has more valuable items when you do better, represented by it's value when hovering over it. Loot Boxes include [Trash](https://en.wikipedia.org/wiki/Trash), [Garbage](https://en.wikipedia.org/wiki/Garbage), and on occasion, some dirt. Loot Boxes are also said to rarely contain Trails, supposedly. 
 
