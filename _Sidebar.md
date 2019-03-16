@@ -50,7 +50,7 @@
   * [Augment and Scrap List](https://github.com/Explodncheez/server/wiki/Augment-and-Scrap-List)
 * **Mob Arena**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-Overview)
-  * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-Overview)
+  * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-Rewards)
 * **Mob Arena J (John Cena)**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-J-Overview)
   * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-J-Rewards)
