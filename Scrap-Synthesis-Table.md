@@ -1,16 +1,16 @@
 Using a scrap combination with a high total **count boost** increases the likelihood of getting multiple augments on the same item.  
 Using a scrap combination with a high total **level boost** increases the chance of higher levelled augments.
 
-* Augments marked with + are Project Z exclusives.
+* Augments marked with * are Project Z exclusives.
 <span id="anchor"></span>
 
 <table>
 <tbody>
 <tr class="odd">
-<td>Scrap</td>
-<td>Count boost</td>
-<td>Level boost</td>
-<td>Possible Augments</td>
+<td><b>Scrap</b></td>
+<td><b>Count boost</b></td>
+<td><b>Level boost</b></td>
+<td><b>Possible Augments</b></td>
 </tr>
 <tr class="even">
 <td>Aqueous</td>
