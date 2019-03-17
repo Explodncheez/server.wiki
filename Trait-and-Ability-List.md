@@ -64,26 +64,26 @@ itsa work in progress eh
 
 | **Ability**  | **Lvl** | **Type**  | **Trait<br> Requirement**  | **Description**<br>Parenthesis indicate more than one of the same TM  |
 |---|---|---|---|---|
-| Tackle  |   |   |   |   |
-| Flurry  |   |   |   |   |
-| Gust  |   |   |   |   |
-| Cleave  |   |   |   |   |
-| Signal Beam  |   |   |   |   |
-| Earthquake  |   |   |   |   |
-| Battle Cry  |   |   |   |   |
-| Night Slash  |   |   |   |   |
-| Impale  |   |   |   |   |
-| Quickstep  |   |   |   |   |
-|Life Bond   |   |   |   |   |
-| Healing Orb  |   |   |   |   |
-| Blood Forfeit  |   |   |   |   |
-| Vampyrism  |   |   |   |   |
-| Sanctuary  |   |   |   |   |
-|  Treasure<br>Hunter |   |   |   |   |
-| Icy Wind  |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Tackle  | 5  |  Active | -  | Performs a mighty leap at the target, dealing 1.0x (+0.5x) damage upon impact.<br>**Cooldown:** 5.0 (-2.0) seconds  |
+| Flurry  | 15  |  Active | -  | Performs a flurry of 5 (+1) strikes against opponents within 4 blocks, dealing 250% (+50%) total damage.<br>**Cooldown:** 15.0 (-6.25) seconds  |
+| Gust  | 5  |  Active | -  | Summons a mighty gust of wind, causing large knock- back to mobs within 7 blocks in a frontal cone, and dealing 20% attack damage.<br>**Cooldown:** 10.0 (-4.0) seconds  |
+| Cleave  |10   | Hit  | -  | Attacks damage all opponents within 1 (+1) block(s) of target for 50% (+25%) attack damage.<br>**Cooldown:** 2.0 (-1.0) seconds  |
+| Signal Beam  |  10 | Active  | -  | Conjures a beam of marking aimed at current target, inflicting Vulnerability I (+I) for 6 seconds to all mobs within 3 blocks.<br>**Cooldown:** 10.0 (-2.0) seconds  |
+| Earthquake  | 15  | Active  |  - | Creates a large earthquake, dealing 100% attack damage and huge knockback within (3 + lvl) blocks.<br>**Cooldown:** 10.0 (-4.0) seconds  |
+| Battle Cry  | 10  | Active  | Brash Brave<br>Reckless  |  Grants Resistance (lvl) and Strength (lvl) for 18 seconds to all players and pets within 8 blocks.<br>**Cooldown:** 30.0 (-10.0) seconds |
+| Night Slash  |  25 | Active  |  - | Perform a devastating slash through all mobs between self and target. Deals 110% base attack damage, but increases to 300% as it gets closer to midnight.<br>**Cooldown:** 10.0 (-4.0) seconds  |
+| Impale  | 25  | Active  | Brutal Sadistic<br>Savage  | Pierce through all mobs with a range of [target distance] + 4 or 10 blocks, whichever one is less, dealing 100% attack damage instantly and inflicting Bleed equivalent to 100% attack damage.<br>**Cooldown:** 10.0 (-4.0) seconds  |
+| Quickstep  |  5 |  Active | Agile Hasty<br>Swift  | Gains Speed (3 + lvl x 2) for 8 seconds<br>**Cooldown:** 14.0 (-4.0) seconds  |
+|Life Bond   | 5  | Passive  |  - | Sacrifices (2 x lvl) health to shoot a Life Bond at owner, which transfers the sacrificed health.<br>**Cooldown:** 10.0 (-4.0) seconds |
+| Healing Orb  | 10  | Passive  | -  | Launches and Orb of Healing at owner, providing Regeneration (lvl) for 12 seconds.<br>**Cooldown:** 15.0 (-5.0) seconds  |
+| Blood Forfeit  | 20  | Passive  | Steadfast Loyal<br>Clingy Friendly<br>Jolly Blithe  | If owner falls below 4 hearts, attempts to sacrifice all but 1 of current health to heal owner.<br>**Cooldown:** 180.0 (-60.0) seconds  |
+| Vampyrism  | 10  | Hit  | Reaper  | Heals owner by 10% of damage dealt.<br>**Cooldown:** N/A  |
+| Sanctuary  | 25  | Passive  | Regenerative  | Eludes a permanent Aura of Healing, which restores 1 health to nearby allies within (4 + lvl) blocks every cooldown cycle.<br>**Cooldown:** 4.0 (-1.5) seconds  |
+|  Treasure<br>Hunter | 20  | Passive  | Forager Packrat<br>Scavenger  | (lvl / 10) chance every time an item is scavenged to find a Treasure Chest instead. When found, the pet will walk to a square and make noise. If dug around this area, the Treasure Chest will be obtained. The chest contains loot from a random loot chest.<br>**Cooldown:** N/A  |
+| Icy Wind  | 15  | Active  | Icy Frosted<br>Frozen<Cryomancer>  | Deals up to 50% attack damage to all enemies within 5 blocks in a frontal cone. Also inflicts Slowness (lvl) for up to 7 seconds.<br>**Cooldown:** 9.0 (-2.0) seconds  |
+| Ember  | 15  |  Active | Fiery Blazing<br>Flaming<br>Pyrotechnic  | Deals up to 50% attack damage to all enemies within 5 blocks in a frontal cone. Also ignites these targets for up to 7 seconds.<br>**Cooldown:** 9.0 (-2.0) seconds  |
+| Flare Blitz  |  30 | Active  |  Pyrotechnic | Performs a fiery dash at the target. Upon impact, deals 300 - 400% attack damage and takes 25% of that damage in recoil. Damage dealt is reduced to 100% attack damage if the full recoil damage cannot be taken<br>**Cooldown:** 7.0 (-3.5) seconds  |
+| Absolute Zero  | 30  | Active  | Cryomancer  | Eludes an Aura of Ice when pursuing targets, inflicting Slowness (lvl) for 2 seconds and dealing (0.2 + lvl x 0.3) damage to targets within (5 + lvl x 2) blocks every cooldown cycle.<br>**Cooldown:** 0.5 seconds  |
+| Robin Hood  | 30  | Passive  |  Sharpshooter | Shoots 3 arrows at a time<br>**Cooldown:** 0.5 seconds  |
+| Charge Beam  | 30  | Active  | Voltaic  | Launches a beam of electricity 15 blocks straight ahead. Enemies in its path are immobilized and dealt 250% attack damage over 5 seconds.<br>**Cooldown:** 15.0 (-4.0) seconds  |
+| Blink  | 5  | Active  | -  | Teleports to current target.<br>**Cooldown:** 5.0 (-2.5) seconds  |
