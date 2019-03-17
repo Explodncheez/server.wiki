@@ -16,7 +16,7 @@ This is the first step of Augmentation. To begin disassembly, you must have a **
 
 Most items can be disassembled into different types of Scraps. To disassemble an item, click on the item in your inventory. It will move to the upper GUI. Then click the “Disassemble” icon (flint and steel) to break it down into scraps, destroying the item (duh). Rarer and more valuable items give more valuable scraps.
 
-See DISASSEMBLE TABLE for details
+See [DISASSEMBLE TABLE](https://github.com/Explodncheez/server/wiki/Disassemble-Table) for details
 
 ## 2.Synthesis
 Synthesis is the process of combining your scraps into useful augments, and loading the result onto an **Empty Augmentor** (see [CRAFTING](https://github.com/Explodncheez/server/wiki/Crafting-Recipes)). To synthesize scraps, you must have a **Tinker’s Table** (craft and place an Enchant Table in the Shadow Realm). To open the Synthesis menu, right click on the Tinker’s Table and select the “**Synthesize**” submenu.
@@ -25,7 +25,7 @@ Synthesis is the process of combining your scraps into useful augments, and load
 
 From the Synthesize menu, you may select up to 9 Scraps from your inventory to use. The resulting augments, both type and level, will depend on your choice of Scraps! To synthesize the Scraps, you must be carrying an Empty Augmentor in your inventory (it will be converted to a **Filled Augmentor** holding the resulting augment(s)).
 
-See SYNTHESIS TABLE for details
+See [SCRAP SYNTHESIS TABLE](https://github.com/Explodncheez/server/wiki/Scrap-Synthesis-Table) for details
 
 ## 3.Augmentation
 After you create your augmentors, the last step is to put it on you gear! This is also done on a **Tinker’s Table.**
@@ -50,4 +50,4 @@ Augmented gear must be repaired on a Tinker’s Anvil, under the “**Repair**�
 
 This works similarly to an Overworld anvil, except ONLY the raw material (iron ingots, diamonds, etc) may be used to repair the gear. Each repair costs a small amount of levels (dependent on the number of augments on the item) and restores up to 25% durability. The repair cost never increases.
 
-See LIST OF AUGMENTS for details
+See [LIST OF AUGMENTS](https://github.com/Explodncheez/server/wiki/List-of-Augments) for details
