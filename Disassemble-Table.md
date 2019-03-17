@@ -2,50 +2,50 @@ The amount of scrap received from each item varies depending on the item. E.g. a
 
 | Icon  |  Item |  Common |  Uncommon | Rare  |
 |---|---|---|---|---|
-|   |  Diamond Sword | * Junk<br>* Basic<br>* Metallic<br>* Blade<br>* Sleek  | * Valuable<br>* Powerful<br>* Enhancing<br>* Spiky  | * Brutal<br>* Glistening  |
-|   | Diamond Tools  |  * Junk<br>* Basic<br>* Metallic<br>* Bulky | * Valuable<br>* Powerful<br>* Enhancing<br>* Stunning  | * Brutal<br>* Efficient<br>* Glistening  |
-|   |  Diamond Armor | * Junk<br>* Basic<br>* Metallic<br>* Tough  | * Valuable<br>* Enhancing  |  * Deflecting<br>* Glistening |
-|   | Iron Sword  | * Junk<br>* Basic<br>* Metallic<br>* Blade<br>* Sleek  | * Ironic<br>* Spiky  |  - |
-|   | Iron Tools  |  * Junk<br>* Basic<br>* Metallic<br>* Bulky | * Ironic<br>* Stunning  | -  |
-|   | Iron Armor  | * Junk<br>* Basic<br>Metallic<br>* Bulky<br>* Tough<br>* Ironic  | -  |  - |
-|   | Gold Sword  | * Junk<br>* Basic<br>* Metallic<br>* Blade<br>* Sleek  | * Golden<br>* Spiky  | -  |
-|   | Gold Tools  | * Junk<br>* Basic<br>* Metallic<br>* Bulky  |* Golden<br>* Spiky   |  - |
-|   | Gold Armor  | * Junk<br>* Basic<br>* Metallic<br>* Bulky<br>* Tough<br>* Golden  | -  | -  |
-|   | Stone Sword/Tools  | * Junk  | * Basic  |   |
-|   | Chain Armor  | * Junk<br>* Basic<br>* Metallic<br>* Light<br>* Holey  | -  |   |
-|   | Wood Sword/Tools  | * Junk  | * Basic  | -  |
-|   | Leather Armor  | * Junk<br>* Basic<br>* Soft  | -  | -  |
-|   | Iron Ingot/Block  | * Junk  | * Metallic  |  * Ironic |
-|   | Gold Ingot/Block  | * Junk  | * Metallic  |  * Golden |
-|   | Emeralds/Diamonds  | * Junk  | * Valuable  | * Glistening  |
-|   | Redstone  | * Junk  | * Electric  |  * Enhancing |
-|   | Wool  | * Junk<br>* Soft  | -  |  - |
-|   | Ender Pearl  | * Junk<br>* Ender  |  - | -  |
-|   | Eye of Ender  | * Junk<br>* Ender  | -  | * Ethereal  |
-|   | End Stone  | * Junk<br>* Ender  |  - | -  |
-|   | Elytra  | * Light<br>* Ender<br>* Dextrous<br>* Basic<br>* Sleek  | * Lucky<br>* Enhancing  |  - |
-|   | Blaze Rod/Fire Charge  | * Infernal  | -  | -  |
-|   | Dyes/Banners  | * Colorful  |  - | -  |
-|   |  Ghast Tear | * Junk  |  * Regenerative | * Ethereal  |
-|   | Obsidian  | * Junk<br>* Bulky  | * Impenetrable  | -  |
-|   |  Skulls | * Undead  | * Tainted  | * Soul  |
-|   | Rotten Flesh/Bones/Spider Eyes  | * Junk<br>* Decayed  | -  | -  |
-|   |  Gunpowder/TNT | * Unstable  |  * Explosive<br>* Junk |  - |
-|   | Slime Ball/Block  | * Slimy<br>* Soft  |  - | -  |
-|   | Nether Star/Beacon  | * Hallowed  |  * Soul |  - |
-|   | Enchant Table  | * Inception<br>* Enhancing  | -  | -  |
-|   | Anvil  | * Junk<br>* Bulky<br>* Metallic<br>* Tough<br>* Inception  | -  |  - |
-|   | Prismarine  | * Junk<br>* Aqueous  | -  | -  |
-|   | Sea Lantern  | * Junk<br>* Bright  | -  | -  |
-|   | Raw Fish  | * Junk<br>* Edible  | * Aqueous  |  - |
-|   | Sponge  | * Aqueous<br>* Holey<br>* Soft  |  - | -  |
-|   | Ices/Snow Block  | * Junk<br>* Chilled  |  - |  - |
-|   | Glowstone  | * Bright  | -  | -  |
-|   | Soul Sand/Netherrack/Nether Brick  | * Junk<br>* Dark  | -  | -  |
-|   | Bow  | * Junk<br>* Dextrous<br>* Basic  | -  | -  |
-|   | Golden Apple  | * Edible<br>* Golden  | -  | * Salubrious<br>* Regenerative<br>* Glistening  |
-|   | God Apple  | * Regenerative<br>* Golden<br>* Salubrious<br>* Glistening  | -  | -  |
-|   | Glistening Melon  | * Golden<br>* Edible  | * Glistening  | -  |
-|   | Totem of Undying  | * Junk<br>* Undead<br>* Salubrious  | * Regenerative  | * Soul  |
-|   | Fishing Rod  | * Junk<br>* Sleek<br>* Basic  |  * Aqueous | -  |
-|   | Food  | * Junk<br>* Edible  | -  |  - |
+| ![](https://lh6.googleusercontent.com/QipvxLHsEBVMXoS9TcolyGRi1h2hupzeYbL3UJDGK9p1gNaLHelpnVDrpHbqba-_BEGPhxHSnQbO8nsn5gNG7LoHYbBxhi6QLQsIjtam)  |  Diamond Sword | * Junk<br>* Basic<br>* Metallic<br>* Blade<br>* Sleek  | * Valuable<br>* Powerful<br>* Enhancing<br>* Spiky  | * Brutal<br>* Glistening  |
+| ![](https://lh6.googleusercontent.com/Ww_WI8A0gJBn3vMMwxdnQ7W3l9UZYEOefI2ADyn4EnJ7OCadmKManpzRrglv-NAj3XL_N9_a6jm99zbuRGPzRoSJamXKx8eGY50pN7yMNCJAs13JF3yK3up6u60OaQI9XM5ogEXr)  | Diamond Tools  |  * Junk<br>* Basic<br>* Metallic<br>* Bulky | * Valuable<br>* Powerful<br>* Enhancing<br>* Stunning  | * Brutal<br>* Efficient<br>* Glistening  |
+| ![](https://lh3.googleusercontent.com/URtto57fO2FseCEKipi_wmotA3Z5PHt6FoaV2LXyZfd1wjFMajABKsGGEHOGQ0nToz349jrMt1HOnFeZ49rQOhWt11aS3alIpsg8f5IBqYCvy-LurMlmxXpm1xxcg2ZhxAe1letV)  |  Diamond Armor | * Junk<br>* Basic<br>* Metallic<br>* Tough  | * Valuable<br>* Enhancing  |  * Deflecting<br>* Glistening |
+| ![](https://lh5.googleusercontent.com/LcULm-DoOd0q6kf78pMmgSFx9elr-g4psjxqmA4EK7k21st25WzHzpvjQBth_eOkf64aFubjJiuu-ZlzczKa9xXiUlU4ORGFJndegKDEjPeGnYFVKJTHDO5GrjT_UhcWC6wQJxbd)  | Iron Sword  | * Junk<br>* Basic<br>* Metallic<br>* Blade<br>* Sleek  | * Ironic<br>* Spiky  |  - |
+| ![](https://lh3.googleusercontent.com/2dSKKxNLy1kCUju2J_VKh8VIXW_AbKnZylmIdpdST87ZlUdgbhXOKGaaCqyGqVXYHmFnef0CkNCserIw9zZMTRfZMqH110U1AZxJjm6RqnNVaEt6tsmYLYTS9uQnBIF4hi2vyk23)  | Iron Tools  |  * Junk<br>* Basic<br>* Metallic<br>* Bulky | * Ironic<br>* Stunning  | -  |
+| ![](https://lh5.googleusercontent.com/Cg8K_YgDsX8O6OhZ-3LZZEVjh2C3IOpKv1ta1GQwPhlqMyqpUQhuPCsh7hp9VpZpyw5DUEmlr5xbX9uJqW5rsseGNnTYwuWOg7NCSrdHTrJzMLZTagFC15JBe6tsroeCsharlWnH)  | Iron Armor  | * Junk<br>* Basic<br>Metallic<br>* Bulky<br>* Tough<br>* Ironic  | -  |  - |
+| ![](https://lh6.googleusercontent.com/ppX5mu8ty05d2mopaMG8NqZqblkoC7nyi7B1lYDNo-Ja8PNmbE8UPi_Ihvh3ylVeNZyLKA0AsBcOMNbunGtCvVtyHxsvXku2GottcUZki5TNrWkAUjOltggjXQLkMvJze2IA-vJM)  | Gold Sword  | * Junk<br>* Basic<br>* Metallic<br>* Blade<br>* Sleek  | * Golden<br>* Spiky  | -  |
+| ![](https://lh4.googleusercontent.com/RES1a5SqWoKs_3G1_oM2kawarxvHZLP3azSxl9ppEe9o5gaQkGlUAxxTzreRDtFnENRs3Jo9VS8HQsR485ZWaiCaGOBsTTpcUcyyyXibxcW_vxASryIUqsne6GXtfqe8TYb-Ew5w)  | Gold Tools  | * Junk<br>* Basic<br>* Metallic<br>* Bulky  |* Golden<br>* Spiky   |  - |
+| ![](https://lh6.googleusercontent.com/NymDiVlfAyok3INd8zvlMFHpIlzWCd9nYbnI4j9YjFABqoal0-V4b9SfKRovmiy-9SUBlqhcToW2azu_Mqrj37grPaFmAhXlOLwk35YQemN7Fmn0jx-2YLF6UQH0HYl8Lk9A3zVR)  | Gold Armor  | * Junk<br>* Basic<br>* Metallic<br>* Bulky<br>* Tough<br>* Golden  | -  | -  |
+| ![](https://lh3.googleusercontent.com/4xi4QFia3jTG8Sr72YmU4tQNYDzO7XY4eCMH_C_7v2gKhRgHIDw6_Da44VlD0o-oQqDM5UhLycouZoEGKhkvWpZwTI6O4xCNSV2nXBmLxVywyRHqujiFY3Ur5_HDO0NvRkuFCHrf)  | Stone Sword/Tools  | * Junk  | * Basic  |   |
+|  ![](https://lh3.googleusercontent.com/AAbmSxwbtWVWsrq98QViUtGTWF4QqzKrmkV5_IZOHKCbo390rL2uu7EXzBMpIO0a9NuwuFnaivWmD4QEOZ-xrNf1TrD0P5Pv2kzaXw49Xkh4IEoZ6BeDkYcGsH_itai6lHkUP2T2) | Chain Armor  | * Junk<br>* Basic<br>* Metallic<br>* Light<br>* Holey  | -  |   |
+| ![](https://lh5.googleusercontent.com/Qzq-59TSrdOPhsMSGZih44wH1vUv_P48dzXzLJ7rwoCWyL_GIPLROjLHkXr1ZkJFxbrzsekxVvvQtCAqveKMmDYrcS1Qvkk7rn9WQDWnAxf-SfGj0ZxjhK_sOuqu88eTL44UmhWe)  | Wood Sword/Tools  | * Junk  | * Basic  | -  |
+| ![](https://lh6.googleusercontent.com/1TT1gdNkydGAAIEKA4T3ki2GzO3UxI2_cv__mnZuRoL26L_rpMJMnfOf0JA3mQhTjuQX18cZFKcLK2q8oPg79mEeHlqfZzX8hxDNLrKcaFY9QvFaNTe1e7PonlUoW4DcZr6rDvD-)  | Leather Armor  | * Junk<br>* Basic<br>* Soft  | -  | -  |
+| ![](https://lh4.googleusercontent.com/WVZKVoHcQQFOId7w7A-7RUgPKYxNSZEXn9oRPcRYcUp-5GVVt_We7ccCA_hWH-Ul-_63LU2FdaXAiqh0yYyIGI9sd0ekJNCOLOLSvKUOzRIHylSfLyHLBJ-akYr7nRlVz4dVvK0t)  | Iron Ingot/Block  | * Junk  | * Metallic  |  * Ironic |
+|  ![](https://lh5.googleusercontent.com/rL78Ne2qbRriWbLbDDlvwZ-1frbpcxIXhCoJ1knsOZ-h464XN2g0vdYNNg_Qr7r76c5hUoHOIzbI0b0xjKb4FNjy4yiNrARe9RftNc4evJXFqMIL3zgC9wdYsZkop3VbIzujnQZG) | Gold Ingot/Block  | * Junk  | * Metallic  |  * Golden |
+| ![](https://lh6.googleusercontent.com/na3yKEmn-wYyrHxBkPu6C6QBjtI-8crkiNQeN77-1xHgb1SDC6hRd1-xCMcBjtnECmPs0Wg5iRzzKUb9dD0eJa3TEKEmfJ3Q9We_S-Q5wns89lA2XDavhxG0gvsIIc_jsvRe73Cd)  | Emeralds/Diamonds  | * Junk  | * Valuable  | * Glistening  |
+| ![](https://lh6.googleusercontent.com/oae-T45KF8rxdPTFyAh2sSfrK1HRZN6lY7QR1huqY5C4-_TF0sioKcbCH-ZnyUFaD0Tyoh7luq060f-scLV5rI6mfeLr_UgrwjTmkG4cxlkvGYbRh8s7-zatr2va1N63myttVL_6)  | Redstone  | * Junk  | * Electric  |  * Enhancing |
+| ![](https://lh6.googleusercontent.com/3dZREWSVd0hSnBH90JskFL_z_AHcom4iAVaf4LsixvZUImzSf55aNP_33x0a6jzV7ESycLJlyjpR1s7Mhdbrq2DkVo6aZl3tUhDuVbL1h_-ZNIsQqCV-YKjRFXlNl6qrQnBY7y3a)  | Wool  | * Junk<br>* Soft  | -  |  - |
+|  ![](https://lh5.googleusercontent.com/qu67f2_3OWjRxSNRQ_NzcMf1AwOfuFnSXHFwvKdkCEVX5rfKhkor5B18V7CDjJXRdWxdB4G3Y_bBoWc98_wJYzox9ZdT6wENS4qhkosgj9Os9a9mLJtAGYM0esyV_POvoIaEaAwZ) | Ender Pearl  | * Junk<br>* Ender  |  - | -  |
+| ![](https://lh6.googleusercontent.com/0eejU7UKlCnbO5huTvgmfT54y75Vh9kVRRpp6sE5qcH1vnoqe6sl19sMxDbx55sBDMaxZZtMy1NMfm3OHCo0nFDRm8TwYPVKQpIB0Zh6a5sOlhFyCvkWybOSkBMaS9oU35CYeWzt)  | Eye of Ender  | * Junk<br>* Ender  | -  | * Ethereal  |
+| ![](https://lh3.googleusercontent.com/wBCTWqgXiwYuFzNEZfdOJ8bScHXaeTWQXQ-giuU50n6eMIhZVId1z5HFwJfZWYay_0gqgyDote42QDumlsV-9Sxx916l1-Lz1AvNSlktXN7lX5suHwwgX_8WIOfz7Hc2CgVVnjD1)  | End Stone  | * Junk<br>* Ender  |  - | -  |
+| ![](https://lh6.googleusercontent.com/12IEhUtMJCjAxXYzfjkyVsosouosD-opeT5F70i8hxW3NEPq1hq6JZKtAGBN7z4GH4ymcmv3-JUPwU6PvIDlUawj8tKQidaAgotr_yX6ucb_5IqtW2TxxV16SyqII4ZvTrRtBX9Y)  | Elytra  | * Light<br>* Ender<br>* Dextrous<br>* Basic<br>* Sleek  | * Lucky<br>* Enhancing  |  - |
+|  ![](https://lh4.googleusercontent.com/i_TKn7hp_SFcUN9PWHWDlYrLAO9SnSChpxl0TOhjHw1QMN_ZOfENUjcXqftOqyuGnOBacgflL0Yer4ibc56iBPXrx9mO8p-IlSu3kGdiYJULLt7-ZTMMwnAsCtwqDBPKEyMv0wwW) | Blaze Rod/Fire Charge  | * Infernal  | -  | -  |
+| ![](https://lh3.googleusercontent.com/ejC_OxcOY1ATA-jogxL6hDUteDznbJuYOGeqF8_wP5n3HFz7Fv_8H8NgiaqEpjr6Y2j2uyWLu384hMvljm-07X1LeSkHSh6u6bqLSvT457d9s70yzF43wgLrcPhDDRbU5KnvSceJ)  | Dyes/Banners  | * Colorful  |  - | -  |
+| ![](https://lh5.googleusercontent.com/ltUzihldMzuC_ebj1YnzK1Q4AZDtVvzXWCGYmizjkHVd0JHkssk6fRr8A6Ol3eqnP3rd4kgaHitUWT-YtoV_AdwMFCaNWfOUn552FIsw2Q41lEMuiCAeRP45xsSASk0h6_Fh_oa5)  |  Ghast Tear | * Junk  |  * Regenerative | * Ethereal  |
+| ![](https://lh4.googleusercontent.com/QkGdMjlnFxWBUwWPDvTgQj4k_97D7qvIVCGAgJqkFQ2nMHjeKL77PfGJmiynL8VrUSNMyD87QyeJSuMM1sDaC-5Xp6kfNCc4H__JjKgwtXuh7mCs2GohfDwtmr_mMA3m-CcET6iu)  | Obsidian  | * Junk<br>* Bulky  | * Impenetrable  | -  |
+| ![](https://lh3.googleusercontent.com/CqNE8Okd4M0TNp6jtGtWP4ttXtr0o9z3Pw6baUE8D6b8l0_-Kv9AT-fLsl1tqneiMOKxb7YjJR95NVABKYaRJnDm5l3LhCL1Pu1p_J5LEFaD30RX1xbrK5qoerTDqOVN5-SM0FO_)  |  Skulls | * Undead  | * Tainted  | * Soul  |
+| ![](https://lh6.googleusercontent.com/WiWC4MW1kRzeBH0ZNtRMXwxcfVRjmYxRAzQIMBZAe8nS4AqJguSRg338r5KYJSiy7cR44WNx-s47_dNJRn4XpYzaAmu3NBuXlWgtVvIBzZAzw0BN8gWCfb7oQf5q6DfrjB2fCBpK)  | Rotten Flesh/Bones/Spider Eyes  | * Junk<br>* Decayed  | -  | -  |
+| ![](https://lh3.googleusercontent.com/L73DtFCUDw6sAvRJOUijDeT5OVow3MMq9simfJG3pKN7LShHhQFqHF227jOkFQhEEfSRM60Y1hFkutI_DDbs5LvhVXLnWBx4n0qOVo8XHYohipN85nyVoToNDL8C1W7QLqMDiRJA)  |  Gunpowder/TNT | * Unstable  |  * Explosive<br>* Junk |  - |
+| ![](https://lh4.googleusercontent.com/s5HAnvA1fqBtKaZBPd2shvNhR6Wxpndm64989DEPJ5FvD0OcsgBghP7p76gtYGDQQjpomYD7kzc1_rYDIZiN6oTEQnzMZ3L046cXNK2MD6T_NGmgeoGwf20jroJfEValZPrCA6Td)  | Slime Ball/Block  | * Slimy<br>* Soft  |  - | -  |
+| ![](https://lh5.googleusercontent.com/CPvs_cBtPwc53dhKftam6KnwWsNJh4DxQUz_LlsWNmWA1ZZ_TIAbAjRHynkNRJgQWgNTz9_gtPyUQp7FyP9Zid-TnRdv5Wm8t5CkRjsocR0rEFRX2GZVetxDlaEJZ3xVhhNF0I9v)  | Nether Star/Beacon  | * Hallowed  |  * Soul |  - |
+|  ![](https://lh4.googleusercontent.com/GGPKITCv9hDWGMMUu8NKvl50FR3omZfOUEbxwb75iWe13WgHBgVesisx6IysJVdniCsN8CRSYLVcpY009c_RHEMdO9ILT_LNv65zIKxPTKGWewK1ECua_P2hBWFm4O2OQZuMHhQj) | Enchant Table  | * Inception<br>* Enhancing  | -  | -  |
+| ![](https://lh3.googleusercontent.com/SIJEXPpMcGIa5l_haR-0RIkSq7LNaV-6jvM0_C4Sr1VMITRyFzeA-therK3zGmry7bnobQAZfU5YRYQX4wbryNEM8nyDjsiFEBx2xad9h2Ak-WxDgzVf3GJA9QpppVKwpNICwWqo)  | Anvil  | * Junk<br>* Bulky<br>* Metallic<br>* Tough<br>* Inception  | -  |  - |
+| ![](https://lh6.googleusercontent.com/UruxwnOibIEoL6c6wMOPy52B52rWXYyClw_YapzV_HAeQUaTWDYPX68RdqPuSJ11b_M3E7ygIy-L1EnXzUYpRxN0n8r8kFfoG2ZoDb1SUx6Qhga8Tte4HB9qTvhTOVgpRTfiOZBn)  | Prismarine  | * Junk<br>* Aqueous  | -  | -  |
+| ![](https://lh5.googleusercontent.com/KK5QaT0jD9YCMI8e0ScGSZ0qTR-xVQm4ScOpM76pwEp8Np45RM7hYMEwrKnTBAlxRJzc3IT4zTSu84fNUYWwPTaKcnXFlR-jONlgO5hkprdkyQqAUwZJWo2LCV55syK-LYJEi1QA)  | Sea Lantern  | * Junk<br>* Bright  | -  | -  |
+|  ![](https://lh5.googleusercontent.com/UibO8xvqXGILwifJbfcLd0YGlRX69HDPUikSheIrSap7tq8bmMG4mdmIR-5QQTHMeMQYjlgiITyPCZMZDBXfCGUbnNPmuResso0ip2frCj-dDWXRWHKI8jZWQFelJxONif_7ey7h) | Raw Fish  | * Junk<br>* Edible  | * Aqueous  |  - |
+|  ![](https://lh3.googleusercontent.com/R9mcbz1SFmKyzgKsD7fojPfVSHULFgMsGLcYiWYGY2Z6h8GOE3K8mAXeFvzEtykfLMFcb4Oj8OHuP3Tfgu1dGgz1UOm4mhf-nfDwSPbjOdXZCe_DJkyTJmSkK7IZnCWRsMB9Lg4X) | Sponge  | * Aqueous<br>* Holey<br>* Soft  |  - | -  |
+| ![](https://lh3.googleusercontent.com/eK76LJfCw7v5juU1rDvrd2l2OXXYceZo878G-rNhRi82BHsgZj3GoLn2HWAndswcOGcQbD2vflse2A2SHU-si9FqpHm_qBsUerV9sJDliAoRtHQPRse6XnrNprrRbGcWuDTs9TSs)  | Ices/Snow Block  | * Junk<br>* Chilled  |  - |  - |
+| ![](https://lh6.googleusercontent.com/KRS4f8RuA5JHypSmDYYD2XkEq6yHPmeieJQ_l4WarHMSQSTF00C6f1N8VgA3Hz7ebKVwD68e8nymn1EuPzI1pOm6MxvyEG-1hjZw6DF6w99BtJxpVATnpHhiI82LW1HZa6bU3xCU)  | Glowstone  | * Bright  | -  | -  |
+|  ![](https://lh5.googleusercontent.com/cvOXHj8Togj8qRUrqL_Gj7PIquGNDvH8AH8znwhjXSyyLOYkD5xlo0FBx4iDeabKoCk9Fv8nrAmrBb4mNNlEHHx4atn77MJuwj1d8UQ_hkDIShyjScYwXPPIxvDyaa-W1jXnIuXE) | Soul Sand/Netherrack/Nether Brick  | * Junk<br>* Dark  | -  | -  |
+|  ![](https://lh6.googleusercontent.com/g_82l_nCE9FZHw8dbhnQLhxL30vMgm5qWZJ5pyZwOrz90KD1sUUxpGbUVaqux9zV_qZr_lh54f8nyiJkq0GT1eGGRcU8VQ3fM36HisV4-ojjR5ewlg7oxX_ekc8aWfqbXPeCoef5) | Bow  | * Junk<br>* Dextrous<br>* Basic  | -  | -  |
+|  ![](https://lh4.googleusercontent.com/lm3hTZ0h9wWboI0gSVjc0QKWrOiNzXnbMayfFv8reVx4XrjEJ8npOOF3X5esEXqZw237k-7X6qCdbnw39AYzyRbJqutogODjFpKK_Eo0sf0Avj6dynpnULdUns1TN20uL_GRDtme) | Golden Apple  | * Edible<br>* Golden  | -  | * Salubrious<br>* Regenerative<br>* Glistening  |
+| ![](https://lh4.googleusercontent.com/lm3hTZ0h9wWboI0gSVjc0QKWrOiNzXnbMayfFv8reVx4XrjEJ8npOOF3X5esEXqZw237k-7X6qCdbnw39AYzyRbJqutogODjFpKK_Eo0sf0Avj6dynpnULdUns1TN20uL_GRDtme)  | God Apple  | * Regenerative<br>* Golden<br>* Salubrious<br>* Glistening  | -  | -  |
+|  ![](https://lh4.googleusercontent.com/C7liRQZ2cqns1qysbNlrHAGRO5Nh-WKvdk2fneIl2qfSUD9IHNnIzfe-OKZTkk7hBMpGaH-o5k-8Kc77MGagCEejN8w9PfgMNdyYcES2Q_Yn3QSNHXdJJgp10pLmJT1T6ncc_-Uf) | Glistening Melon  | * Golden<br>* Edible  | * Glistening  | -  |
+| ![](https://lh3.googleusercontent.com/cDLaeAkyGfU-xQcz2ZP0EcmVsLXbF3Eqd8UWW37mTFP-R7XTYGpSwkTQI0IhQURIifxy65uwkKhY6xaY6SKoGWRY28xySJw2LRtdI-hXxBx3a9jlu0xy6OWgvwYQEews_YRwA1Za)  | Totem of Undying  | * Junk<br>* Undead<br>* Salubrious  | * Regenerative  | * Soul  |
+|  ![](https://lh4.googleusercontent.com/3h5hCxEWuGa85YVyFtfbTuv4UXlpF1uG6OpwalMheQKULqCp92npKkBUFWyoz4XqgLIIgQalJAFFrG2Wzcnrn5pnW-x6jJ2CwvZJEk35P_7AqjnkiVV0VJVTpagpduFUhBBme5rx) | Fishing Rod  | * Junk<br>* Sleek<br>* Basic  |  * Aqueous | -  |
+| ![](https://lh4.googleusercontent.com/PWnX85Qt3c7XQLifv9dTmP3oPFNbGKPYDt3erSkrA5YdWSt2fVTAaN0em7ldoUGBv7xck-KZfoapahAZ-uAaHDKbtxrEy_nwuFS4doNeP_Lt1ztzYojVclDgUBOcrbxJkUSiJ-Jr)  | Food  | * Junk<br>* Edible  | -  |  - |
