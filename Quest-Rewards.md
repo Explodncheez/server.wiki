@@ -3,7 +3,6 @@
 Spend your quest points (acquired from [QUESTS](https://github.com/Explodncheez/server/wiki/Quests)) on items that you can't get anywhere else! Ideally before they **disappear on new season start.**
 
 **Quest Rewards are as follows:**  
-**CAUTION: MAGIC PAPER IS UNUSABLE CURRENTLY, AND CANNOT BE PLACED IN THE SAFE DEPOSIT, AVOID BUYING UNTIL FURTHER NOTICE**
 
 | Icon  | Item  |  Description | Cost  |
 |---|---|---|---|
