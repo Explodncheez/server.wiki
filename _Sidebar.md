@@ -62,3 +62,4 @@
   * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-Rewards)  
 ## Lore
   * [Enemies](https://github.com/Explodncheez/server/wiki/Enemies-of-Accell)
+  * [Allies](https://github.com/Explodncheez/server/wiki/Allies-of-Accell)
