@@ -56,7 +56,7 @@
 <td>Anti-fire</td>
 <td>Armor</td>
 <td>3</td>
-<td>Provides immunity to all fire damage. At level II and above, heals you for (level x 25%) of would-be damage.</td>
+<td>Provides immunity to all fire damage. At level II and above, heals you for (level x 25%) of would-be damage every 4 seconds.</td>
 </tr>
 <tr class="even">
 <td>Flammable</td>
@@ -68,25 +68,25 @@
 <td>Poison Purge</td>
 <td>Armor</td>
 <td>5</td>
-<td>Reduces poison damage by (level x 50%). At levels 3, 4, and 5, respectively heals you for 20%, 60%, and 100% of would-be damage.</td>
+<td>Reduces poison damage by (level x 50%). At levels 3, 4, and 5, respectively heals you for 20%, 60%, and 100% of would-be damage every 4 seconds.</td>
 </tr>
 <tr class="even">
 <td>Hallowed</td>
 <td>Armor</td>
 <td>5</td>
-<td>Reduces wither damage by (level x 50%). At levels 3, 4, and 5, respectively heals you for 20%, 60%, and 100% of would-be damage.</td>
+<td>Reduces wither damage by (level x 50%). At levels 3, 4, and 5, respectively heals you for 20%, 60%, and 100% of would-be damage every 4 seconds.</td>
 </tr>
 <tr class="odd">
 <td>Amphibious</td>
 <td>Armor</td>
 <td>3</td>
-<td>Provides immunity to drowning damage. At level II and above, heals you for (level x 25%) of would-be damage.</td>
+<td>Provides immunity to drowning damage. At level II and above, heals you for (level x 25%) of would-be damage every 4 seconds.</td>
 </tr>
 <tr class="even">
 <td>Mole</td>
 <td>Armor</td>
 <td>3</td>
-<td>Provides immunity to suffocation damage. At level II and above, heals you for (level x 25%) of would-be damage.</td>
+<td>Provides immunity to suffocation damage. At level II and above, heals you for (level x 25%) of would-be damage every 4 seconds.</td>
 </tr>
 <tr class="odd">
 <td>Masochistic</td>
