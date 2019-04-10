@@ -421,9 +421,9 @@
 </tr>
 <tr class="even">
 <td>Mending</td>
-<td>All</td>
+<td>N/A</td>
 <td>1</td>
-<td>Same as vanilla.</td>
+<td>Cannot be obtained.</td>
 </tr>
 <tr class="odd">
 <td>Stomp</td>
