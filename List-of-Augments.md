@@ -435,7 +435,7 @@
 <td>Sneak</td>
 <td>Boots</td>
 <td>1</td>
-<td>You are untargetable by mobs while sneaking. Does not cancel existing aggression.</td>
+<td>You are untargetable by mobs while sneaking. Left clicking or placing a block disables the effect for 20 seconds. Does not cancel existing aggression.</td>
 </tr>
 <tr class="odd">
 <td>Feast</td>
