@@ -47,7 +47,8 @@
   * [Mob Changes](https://github.com/Explodncheez/server/wiki/Shadow-Realm-Mobs)
   * [Biomes List](https://github.com/Explodncheez/server/wiki/Shadow-Realm-Biomes)
   * [Augmenting Guide](https://github.com/Explodncheez/server/wiki/Augments-Guide)
-  * [Disassemble Table](https://github.com/Explodncheez/server/wiki/Disassemble-Table)
+  * [Item Disassembly Table](https://github.com/Explodncheez/server/wiki/Disassemble-Table)
+  * [Augment Disassembly Table](https://github.com/Explodncheez/server/wiki/Disassemble-Augment)
   * [List of Scraps](https://github.com/Explodncheez/server/wiki/Scrap-Synthesis-Table)
   * [List of Augments](https://github.com/Explodncheez/server/wiki/List-of-Augments)
 * **Mob Arena**
