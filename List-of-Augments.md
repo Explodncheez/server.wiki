@@ -60,7 +60,7 @@
 </tr>
 <tr class="even">
 <td>Salvation</td>
-<td>Helmets</td>
+<td>Armor</td>
 <td>3</td>
 <td>(3 + level)% chance to reduce the damage of a hit taken to 1.</td>
 </tr>
