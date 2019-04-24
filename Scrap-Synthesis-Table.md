@@ -2,6 +2,7 @@ Using a scrap combination with a high total **count boost** increases the likeli
 Using a scrap combination with a high total **level boost** increases the chance of higher levelled augments.
 
 * Augments marked with * are Project Z exclusives.
+
 | Scrap | Count Boost | Level Boost | Possible Augments |
 | :------------: | :---: | :---: | :-------------------------: |
 | Junk | 0.00 | 0.00 |  Inefficient  \|  Sharpened  \|  Blunted  \|  Fragile  \|  Soft Impact  \|
