@@ -1,1 +1,0 @@
-He's currently coding something to automatically write this description page, it's on the backburner, though.
