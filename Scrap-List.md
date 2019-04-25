@@ -52,4 +52,4 @@ Using a scrap combination with a high total **level boost** increases the chance
 | Soul | 0.96 | 0.24 |  Wrath  \|  Soul Split  \|  Salvation  \|  Clear Minded*  \|  Bound*  \|  Retribution  \|  Regenerative  \|  Phoenix Fury  \|
 | Glistening | 0.96 | 0.64 |  Firework  \|  Gleam*  \|  Hallowed  \|  Poison Purge  \|
 | Deflecting | 0.96 | 0.08 |  Freedom  \|  Stomp  \|  Salvation  \|  Waterproof*  \|  Retribution  \|  Protection  \|  Thorns  \|
-| Lucky | 2.80 | 2.80 |  Lure  \|  Salvation  \|  Luck of the Sea  \|  Fortune  \|  Looting  \|  Master Baiter  \|
+| Lucky | 1.80 | 2.40 |  Lure  \|  Salvation  \|  Luck of the Sea  \|  Fortune  \|  Looting  \|  Master Baiter  \|
