@@ -2,105 +2,105 @@ When disassembling augmented items, there is a small chance that some extra scra
 
 | Augment | Scrap Possibilities upon Disassembly |
 | :------------: | :-------------------------: |
-| Sharpened |  Undead  \|  Spiky  \|  Junk  \|  Blade  \|  Powerful  \|  Basic  \|  Explosive  \| |
-| Biting |  Undead  \|  Blade  \|  Powerful  \|  Brutal  \|  Explosive  \| |
-| Smiteful |  Undead  \|  Bright  \|  Hallowed  \|  Powerful  \|  Basic  \|  Brutal  \| |
-| Bug Squisher |  Bulky  \|  Powerful  \|  Basic  \|  Brutal  \| |
-| Agile |  Sleek  \|  Dextrous  \|  Light  \| |
-| Constitution |  Salubrious  \|  Regenerative  \| |
-| Blunted |  Junk  \|  Blade  \|  Electric  \|  Basic  \|  Unstable  \|  Light  \| |
-| Flimsy |  Blade  \|  Electric  \|  Light  \| |
-| Nyctophobia |  Ironic  \|  Undead  \|  Decayed  \|  Dark  \|  Tainted  \|  Basic  \| |
-| Arachnaphobia |  Slimy  \|  Dark  \|  Basic  \|  Holey  \| |
-| Encumber |  Bulky  \|  Slimy  \|  Edible  \|  Stunning  \|  Chilled  \|  Metallic  \| |
-| Lifeless |  Unstable  \| |
-| Enlightenment |  Bright  \|  Ethereal  \|  Hallowed  \| |
-| Benightment |  Dark  \|  Tainted  \|  Unstable  \| |
-| Regenerative |  Soul  \|  Salubrious  \|  Hallowed  \| |
-| Heal |  Salubrious  \|  Regenerative  \| |
-| Heal Other |  Salubrious  \|  Regenerative  \| |
-| Heal Group |  Salubrious  \|  Regenerative  \| |
-| Hammerhead |  Bulky  \|  Brutal  \| |
-| Deluge |  Aqueous  \|  Powerful  \|  Enhancing  \| |
-| Anti-fire |  Infernal  \| |
-| Flammable |  Ironic  \|  Infernal  \|  Soft  \| |
-| Poison Purge |  Ender  \|  Glistening  \| |
-| Hallowed |  Undead  \|  Ethereal  \|  Glistening  \|  Hallowed  \| |
-| Amphibious |  Aqueous  \| |
-| Mole |  Undead  \| |
-| Immolate |  Infernal  \|  Draconic  \| |
-| Fragile |  Junk  \|  Decayed  \|  Basic  \| |
-| Masochistic |  Ironic  \|  Brutal  \| |
-| Soul Split |  Soul  \|  Hallowed  \|  Tainted  \| |
-| Venom |  Ender  \|  Decayed  \|  Dark  \| |
-| Corrosive |  Undead  \|  Dark  \|  Tainted  \| |
-| Fire Aspect |  Infernal  \|  Draconic  \| |
-| Ice Aspect |  Stunning  \|  Chilled  \| |
-| Knockback |  Bulky  \|  Blade  \|  Brutal  \| |
-| Soft Impact |  Slimy  \|  Soft  \|  Junk  \|  Blade  \|  Light  \| |
-| Looting |  Valuable  \| |
-| Cleave |  Bulky  \|  Unstable  \|  Brutal  \| |
-| Power |  Powerful  \|  Basic  \|  Brutal  \|  Explosive  \| |
-| Magebane |  Powerful  \|  Tainted  \|  Brutal  \| |
-| Punch |  Bulky  \|  Holey  \| |
-| Cushion |  Slimy  \|  Soft  \|  Light  \| |
-| Flame |  Infernal  \|  Draconic  \| |
-| Infinity |  Ender  \|  Hallowed  \| |
-| Poisonous |  Ender  \|  Decayed  \|  Dark  \| |
-| Frost |  Slimy  \|  Spiky  \|  Stunning  \|  Chilled  \| |
-| Recoil |  Bulky  \|  Brutal  \| |
-| Longshot |  Powerful  \| |
-| Fragmentation |  Unstable  \|  Explosive  \| |
-| Superheat |  Infernal  \|  Draconic  \| |
-| Flux |  Bulky  \|  Efficient  \|  Unstable  \|  Explosive  \| |
-| Prospect |  Golden  \|  Inception  \|  Electric  \| |
-| Fortune |  Golden  \|  Valuable  \| |
-| Silk Touch |  Soft  \|  Ethereal  \| |
-| Efficiency |  Efficient  \|  Golden  \|  Tough  \|  Enhancing  \|  Powerful  \| |
-| Unbreaking |  Tough  \|  Impenetrable  \|  Enhancing  \|  Metallic  \| |
-| Luck of the Sea |  Valuable  \|  Fishy  \| |
-| Lure |  Sleek  \|  Fishy  \| |
-| Aqua Affinity |  Aqueous  \|  Fishy  \| |
-| Depth Strider |  Aqueous  \|  Sleek  \| |
-| Protection |  Soft  \|  Tough  \|  Impenetrable  \|  Deflecting  \|  Regenerative  \|  Metallic  \|  Basic  \| |
-| Feather Falling |  Soft  \|  Light  \| |
-| Dolphin |  Poseidon  \| |
-| Thorns |  Spiky  \|  Deflecting  \| |
-| Stomp |  Bulky  \|  Deflecting  \|  Unstable  \|  Explosive  \| |
-| Aftershock |  Unstable  \|  Explosive  \| |
-| Sneak |  Ethereal  \|  Dextrous  \|  Light  \| |
-| Gorge |  Salubrious  \|  Edible  \| |
-| Inspect |  Inception  \|  Electric  \| |
-| Firework |  Ironic  \|  Glistening  \|  Colorful  \| |
-| Freedom |  Salubrious  \|  Impenetrable  \|  Deflecting  \| |
-| Wisdom |  Hallowed  \| |
-| Frost Walker |  Chilled  \| |
-| Master Baiter |  Ironic  \|  Efficient  \|  Aqueous  \|  Sleek  \|  Valuable  \| |
-| Fish Grinder |  Efficient  \| |
-| Phoenix Fury |  Soul  \|  Hallowed  \| |
-| Retribution |  Soul  \|  Undead  \|  Deflecting  \|  Brutal  \| |
-| Wrath |  Soul  \|  Undead  \|  Unstable  \|  Brutal  \| |
-| Inefficient |  Junk  \|  Decayed  \|  Basic  \| |
-| Gleam |  Golden  \|  Bright  \|  Glistening  \|  Hallowed  \| |
-| Humidify |  Aqueous  \| |
-| Conflagrate |  Infernal  \|  Draconic  \| |
-| Absolute Zero |  Chilled  \| |
-| Clear Minded |  Soul  \|  Ethereal  \|  Hallowed  \| |
-| Quenching |  Aqueous  \|  Chilled  \| |
-| Insulation |  Infernal  \|  Soft  \| |
-| Insanity |  Undead  \|  Decayed  \|  Dark  \|  Tainted  \| |
-| Instability |  Ender  \|  Unstable  \|  Explosive  \| |
-| Bound |  Soul  \| |
-| Waterproof |  Aqueous  \|  Impenetrable  \|  Deflecting  \| |
-| Enderbane |  Ender  \| |
-| Vitality |  Salubrious  \|  Regenerative  \| |
-| Satiation |  Salubrious  \|  Edible  \| |
-| Channeling |  Poseidon  \|  Electric  \| |
-| Loyalty |  Ironic  \|  Slimy  \| |
-| Riptide |  Aqueous  \|  Poseidon  \| |
-| Impaling |  Aqueous  \|  Basic  \| |
-| Goring |  Brutal  \| |
-| Respiration |  Aqueous  \| |
-| Hot Rod |  Infernal  \|  Draconic  \| |
-| Salvation |  Soul  \|  Lucky  \|  Deflecting  \| |
-| Harpooning |  Poseidon  \| |
+| Absolute Zero | \| Chilled  \| |
+| Aftershock | \| Explosive  \|  Unstable  \| |
+| Agile | \| Dextrous  \|  Light  \|  Sleek  \| |
+| Amphibious | \| Aqueous  \| |
+| Anti-fire | \| Infernal  \| |
+| Aqua Affinity | \| Aqueous  \|  Fishy  \| |
+| Arachnaphobia | \| Holey  \|  Dark  \|  Basic  \|  Slimy  \| |
+| Benightment | \| Dark  \|  Tainted  \|  Unstable  \| |
+| Biting | \| Explosive  \|  Undead  \|  Powerful  \|  Blade  \|  Brutal  \| |
+| Blunted | \| Electric  \|  Basic  \|  Light  \|  Blade  \|  Junk  \|  Unstable  \| |
+| Bound | \| Soul  \| |
+| Bug Squisher | \| Bulky  \|  Basic  \|  Powerful  \|  Brutal  \| |
+| Channeling | \| Electric  \|  Poseidon  \| |
+| Clear Minded | \| Soul  \|  Ethereal  \|  Hallowed  \| |
+| Cleave | \| Bulky  \|  Brutal  \|  Unstable  \| |
+| Conflagrate | \| Infernal  \|  Draconic  \| |
+| Constitution | \| Salubrious  \|  Regenerative  \| |
+| Corrosive | \| Dark  \|  Undead  \|  Tainted  \| |
+| Cushion | \| Light  \|  Slimy  \|  Soft  \| |
+| Deluge | \| Powerful  \|  Aqueous  \|  Enhancing  \| |
+| Depth Strider | \| Aqueous  \|  Sleek  \| |
+| Dolphin | \| Poseidon  \| |
+| Efficiency | \| Efficient  \|  Powerful  \|  Golden  \|  Enhancing  \|  Tough  \| |
+| Encumber | \| Bulky  \|  Edible  \|  Slimy  \|  Metallic  \|  Stunning  \|  Chilled  \| |
+| Enderbane | \| Ender  \| |
+| Enlightenment | \| Ethereal  \|  Hallowed  \|  Bright  \| |
+| Feather Falling | \| Light  \|  Soft  \| |
+| Fire Aspect | \| Infernal  \|  Draconic  \| |
+| Firework | \| Colorful  \|  Glistening  \|  Ironic  \| |
+| Fish Grinder | \| Efficient  \| |
+| Flame | \| Infernal  \|  Draconic  \| |
+| Flammable | \| Infernal  \|  Soft  \|  Ironic  \| |
+| Flimsy | \| Electric  \|  Light  \|  Blade  \| |
+| Flux | \| Efficient  \|  Bulky  \|  Explosive  \|  Unstable  \| |
+| Fortune | \| Valuable  \|  Golden  \| |
+| Fragile | \| Basic  \|  Junk  \|  Decayed  \| |
+| Fragmentation | \| Explosive  \|  Unstable  \| |
+| Freedom | \| Salubrious  \|  Impenetrable  \|  Deflecting  \| |
+| Frost Walker | \| Chilled  \| |
+| Frost | \| Spiky  \|  Slimy  \|  Stunning  \|  Chilled  \| |
+| Gleam | \| Glistening  \|  Hallowed  \|  Bright  \|  Golden  \| |
+| Gorge | \| Salubrious  \|  Edible  \| |
+| Goring | \| Brutal  \| |
+| Hallowed | \| Glistening  \|  Ethereal  \|  Hallowed  \|  Undead  \| |
+| Hammerhead | \| Bulky  \|  Brutal  \| |
+| Harpooning | \| Poseidon  \| |
+| Heal Group | \| Salubrious  \|  Regenerative  \| |
+| Heal Other | \| Salubrious  \|  Regenerative  \| |
+| Heal | \| Salubrious  \|  Regenerative  \| |
+| Hot Rod | \| Infernal  \|  Draconic  \| |
+| Humidify | \| Aqueous  \| |
+| Ice Aspect | \| Stunning  \|  Chilled  \| |
+| Immolate | \| Infernal  \|  Draconic  \| |
+| Impaling | \| Basic  \|  Aqueous  \| |
+| Inefficient | \| Basic  \|  Junk  \|  Decayed  \| |
+| Infinity | \| Hallowed  \|  Ender  \| |
+| Insanity | \| Dark  \|  Undead  \|  Tainted  \|  Decayed  \| |
+| Inspect | \| Electric  \|  Inception  \| |
+| Instability | \| Explosive  \|  Ender  \|  Unstable  \| |
+| Insulation | \| Infernal  \|  Soft  \| |
+| Knockback | \| Bulky  \|  Blade  \|  Brutal  \| |
+| Lifeless | \| Unstable  \| |
+| Longshot | \| Powerful  \| |
+| Looting | \| Valuable  \| |
+| Loyalty | \| Slimy  \|  Ironic  \| |
+| Luck of the Sea | \| Valuable  \|  Fishy  \| |
+| Lure | \| Fishy  \|  Sleek  \| |
+| Magebane | \| Powerful  \|  Tainted  \|  Brutal  \| |
+| Masochistic | \| Brutal  \|  Ironic  \| |
+| Master Baiter | \| Efficient  \|  Valuable  \|  Aqueous  \|  Sleek  \|  Ironic  \| |
+| Mole | \| Undead  \| |
+| Nyctophobia | \| Dark  \|  Basic  \|  Undead  \|  Tainted  \|  Decayed  \|  Ironic  \| |
+| Phoenix Fury | \| Soul  \|  Hallowed  \| |
+| Poison Purge | \| Glistening  \|  Ender  \| |
+| Poisonous | \| Dark  \|  Ender  \|  Decayed  \| |
+| Power | \| Basic  \|  Explosive  \|  Powerful  \|  Brutal  \| |
+| Prospect | \| Electric  \|  Golden  \|  Inception  \| |
+| Protection | \| Basic  \|  Impenetrable  \|  Metallic  \|  Soft  \|  Tough  \|  Regenerative  \|  Deflecting  \| |
+| Punch | \| Holey  \|  Bulky  \| |
+| Quenching | \| Aqueous  \|  Chilled  \| |
+| Recoil | \| Bulky  \|  Brutal  \| |
+| Regenerative | \| Soul  \|  Salubrious  \|  Hallowed  \| |
+| Respiration | \| Aqueous  \| |
+| Retribution | \| Soul  \|  Undead  \|  Brutal  \|  Deflecting  \| |
+| Riptide | \| Poseidon  \|  Aqueous  \| |
+| Salvation | \| Soul  \|  Lucky  \|  Deflecting  \| |
+| Satiation | \| Salubrious  \|  Edible  \| |
+| Sharpened | \| Basic  \|  Explosive  \|  Spiky  \|  Undead  \|  Powerful  \|  Blade  \|  Junk  \| |
+| Silk Touch | \| Ethereal  \|  Soft  \| |
+| Smiteful | \| Basic  \|  Hallowed  \|  Bright  \|  Undead  \|  Powerful  \|  Brutal  \| |
+| Sneak | \| Dextrous  \|  Ethereal  \|  Light  \| |
+| Soft Impact | \| Light  \|  Slimy  \|  Blade  \|  Junk  \|  Soft  \| |
+| Soul Split | \| Soul  \|  Hallowed  \|  Tainted  \| |
+| Stomp | \| Bulky  \|  Explosive  \|  Deflecting  \|  Unstable  \| |
+| Superheat | \| Infernal  \|  Draconic  \| |
+| Thorns | \| Spiky  \|  Deflecting  \| |
+| Unbreaking | \| Impenetrable  \|  Metallic  \|  Enhancing  \|  Tough  \| |
+| Venom | \| Dark  \|  Ender  \|  Decayed  \| |
+| Vitality | \| Salubrious  \|  Regenerative  \| |
+| Waterproof | \| Impenetrable  \|  Aqueous  \|  Deflecting  \| |
+| Wisdom | \| Hallowed  \| |
+| Wrath | \| Soul  \|  Undead  \|  Brutal  \|  Unstable  \| |
