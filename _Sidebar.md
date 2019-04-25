@@ -49,7 +49,7 @@
   * [Augmenting Guide](https://github.com/Explodncheez/server/wiki/Augments-Guide)
   * [Item Disassembly Table](https://github.com/Explodncheez/server/wiki/Disassemble-Table)
   * [Augment Disassembly Table](https://github.com/Explodncheez/server/wiki/Disassemble-Augment)
-  * [List of Scraps](https://github.com/Explodncheez/server/wiki/List-of-Scraps)
+  * [List of Scraps](https://github.com/Explodncheez/server/wiki/Scrap-List)
   * [List of Augments](https://github.com/Explodncheez/server/wiki/List-of-Augments)
 * **Mob Arena**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-Overview)
