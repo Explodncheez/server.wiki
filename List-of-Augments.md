@@ -1,6 +1,6 @@
 | **Augment** | **Scrap Possibilities upon Disassembly** |
 | :------------: | :-------------------------: |
-| Absolute Zero | \| Chilled  \| |
+| Absolute Zero* | \| Chilled  \| |
 | Aftershock | \| Explosive  \|  Unstable  \| |
 | Agile | \| Dextrous  \|  Light  \|  Sleek  \| |
 | Amphibious | \| Aqueous  \| |
@@ -10,12 +10,12 @@
 | Benightment | \| Dark  \|  Tainted  \|  Unstable  \| |
 | Biting | \| Explosive  \|  Undead  \|  Powerful  \|  Blade  \|  Brutal  \| |
 | Blunted | \| Electric  \|  Basic  \|  Light  \|  Blade  \|  Junk  \|  Unstable  \| |
-| Bound | \| Soul  \| |
+| Bound* | \| Soul  \| |
 | Bug Squisher | \| Bulky  \|  Basic  \|  Powerful  \|  Brutal  \| |
 | Channeling | \| Electric  \|  Poseidon  \| |
-| Clear Minded | \| Soul  \|  Ethereal  \|  Hallowed  \| |
+| Clear Minded* | \| Soul  \|  Ethereal  \|  Hallowed  \| |
 | Cleave | \| Bulky  \|  Brutal  \|  Unstable  \| |
-| Conflagrate | \| Infernal  \|  Draconic  \| |
+| Conflagrate* | \| Infernal  \|  Draconic  \| |
 | Constitution | \| Salubrious  \|  Regenerative  \| |
 | Corrosive | \| Dark  \|  Undead  \|  Tainted  \| |
 | Cushion | \| Light  \|  Slimy  \|  Soft  \| |
@@ -40,7 +40,7 @@
 | Freedom | \| Salubrious  \|  Impenetrable  \|  Deflecting  \| |
 | Frost Walker | \| Chilled  \| |
 | Frost | \| Spiky  \|  Slimy  \|  Stunning  \|  Chilled  \| |
-| Gleam | \| Glistening  \|  Hallowed  \|  Bright  \|  Golden  \| |
+| Gleam* | \| Glistening  \|  Hallowed  \|  Bright  \|  Golden  \| |
 | Gorge | \| Salubrious  \|  Edible  \| |
 | Goring | \| Brutal  \| |
 | Hallowed | \| Glistening  \|  Ethereal  \|  Hallowed  \|  Undead  \| |
@@ -50,16 +50,16 @@
 | Heal Other | \| Salubrious  \|  Regenerative  \| |
 | Heal | \| Salubrious  \|  Regenerative  \| |
 | Hot Rod | \| Infernal  \|  Draconic  \| |
-| Humidify | \| Aqueous  \| |
+| Humidify* | \| Aqueous  \| |
 | Ice Aspect | \| Stunning  \|  Chilled  \| |
 | Immolate | \| Infernal  \|  Draconic  \| |
 | Impaling | \| Basic  \|  Aqueous  \| |
 | Inefficient | \| Basic  \|  Junk  \|  Decayed  \| |
 | Infinity | \| Hallowed  \|  Ender  \| |
-| Insanity | \| Dark  \|  Undead  \|  Tainted  \|  Decayed  \| |
+| Insanity* | \| Dark  \|  Undead  \|  Tainted  \|  Decayed  \| |
 | Inspect | \| Electric  \|  Inception  \| |
-| Instability | \| Explosive  \|  Ender  \|  Unstable  \| |
-| Insulation | \| Infernal  \|  Soft  \| |
+| Instability* | \| Explosive  \|  Ender  \|  Unstable  \| |
+| Insulation* | \| Infernal  \|  Soft  \| |
 | Knockback | \| Bulky  \|  Blade  \|  Brutal  \| |
 | Lifeless | \| Unstable  \| |
 | Longshot | \| Powerful  \| |
@@ -79,7 +79,7 @@
 | Prospect | \| Electric  \|  Golden  \|  Inception  \| |
 | Protection | \| Basic  \|  Impenetrable  \|  Metallic  \|  Soft  \|  Tough  \|  Regenerative  \|  Deflecting  \| |
 | Punch | \| Holey  \|  Bulky  \| |
-| Quenching | \| Aqueous  \|  Chilled  \| |
+| Quenching* | \| Aqueous  \|  Chilled  \| |
 | Recoil | \| Bulky  \|  Brutal  \| |
 | Regenerative | \| Soul  \|  Salubrious  \|  Hallowed  \| |
 | Respiration | \| Aqueous  \| |
@@ -99,6 +99,6 @@
 | Unbreaking | \| Impenetrable  \|  Metallic  \|  Enhancing  \|  Tough  \| |
 | Venom | \| Dark  \|  Ender  \|  Decayed  \| |
 | Vitality | \| Salubrious  \|  Regenerative  \| |
-| Waterproof | \| Impenetrable  \|  Aqueous  \|  Deflecting  \| |
+| Waterproof* | \| Impenetrable  \|  Aqueous  \|  Deflecting  \| |
 | Wisdom | \| Hallowed  \| |
 | Wrath | \| Soul  \|  Undead  \|  Brutal  \|  Unstable  \| |
