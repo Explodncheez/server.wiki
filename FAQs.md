@@ -1,7 +1,7 @@
 # Applying
 
 ### How do I apply?
-Fill out the Google Form found [here](https://docs.google.com/forms/d/e/1FAIpQLSdKwlOnPj3Gox-OZNEPnk5j_M4EnZOO-5vxxFeAln0J-Qn82g/viewform).
+Fill out the Google Form found [here](https://melonblocks.club).
 
 ### Are there any requirements to applying?
 You must have a Java Minecraft account. That's really about it.
