@@ -43,6 +43,15 @@ Each Season is a timeframe, usually 3 months, where everyone plays on a map. Whe
 ### What plugins do you use?
 You can use /pl in-game. Almost all of them are completely custom, so you won't find them elsewhere.
 
+### What are some cool features?
+Here are just a few:
+* Foxes are tameable, Llamas are rideable.
+* Loot chests contain unique loot for every player.
+* Wolves/Cats/Foxes spawn with two traits each, ranging from increased health to the ability to shoot fire. They can be leveled up to Lv.100 and are rideable, among other things.
+* Shadow Realm -- the super tough, custom end-game dimension, ft. custom structures, custom items, and a custom enchantment system. Full ProtIV diamond armor is a bare minimum to have any chance of survival.
+* A heavily custom Mob Arena, a choose-a-class PvE battle arena, complete with abilities.
+* Many more! Scroll through this wiki to find out!
+
 ### What are the rules?
 There are no strict rules. Strict rules invite devious individuals to do bad things and then try to find loopholes within the rules to excuse those bad things. We understand that this puts a lot of the judicial emphasis on staff judgement, but we have found that having good staff members causes less problems than an inflexible set of rules.
 A loose set of "rules" are as follows:
