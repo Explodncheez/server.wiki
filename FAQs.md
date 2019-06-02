@@ -38,7 +38,7 @@ If you are asking this question, you should carefully read the rules at the bott
 # Server Stuff
 
 ### What is a "Season"?
-Each Season is a timeframe, usually 3 months, where everyone plays on a map. When a season ends, the entire map will be reset and all player items will be deleted (except for limited ones saved in the [Safe Deposit Box](https://github.com/Explodncheez/server/wiki/Safe-Deposit)). <br> New Seasons are also times when most of the recruitment happens, large updates can be implemented, and everyone can get a fresh start on equal footing. Because we are a relatively tight-knit community, it's not always the best experience trying to start from scratch while everyone already has enchanted diamond armor!
+Each Season is a timeframe, usually 3 months, where everyone plays on a map. When a season ends, the entire map will be reset and all player items will be deleted (except for limited ones saved in the [Safe Deposit Box](https://github.com/Explodncheez/server/wiki/Safe-Deposit)). The server spawn will be put up for download, along with any other player builds upon request. <br> New Seasons are also times when most of the recruitment happens, large updates can be implemented, and everyone can get a fresh start on equal footing. Because we are a relatively tight-knit community, it's not always the best experience trying to start from scratch while everyone already has enchanted diamond armor!
 
 ### What plugins do you use?
 You can use /pl in-game. Almost all of them are completely custom, so you won't find them elsewhere.
