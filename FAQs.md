@@ -6,11 +6,14 @@ Fill out the Google Form found [here](https://melonblocks.club).
 ### Are there any requirements to applying?
 You must have a Java Minecraft account. That's really about it.
 
+### How active am I expected to be if I'm accepted?
+There is no activity requirement - be as involved as you're comfortable with.
+
 ### What do you look for in applications?
-I promise we're not super strict, but we do want to see that you're a decent human being and won't come in just to cause trouble and wreck everything for everyone else.
+I promise we're not super strict, but we do want to see that you're a decent human being and won't come in just to cause trouble and wreck everything for everyone else. Malicious people will get kicked immediately.
 
 ### I have a friend that wants to join!
-Talk to a mod or admin! They don't have to fill out the application if you're inviting them.
+Talk to a mod or admin! They don't have to fill out the application if you're inviting them after having played for 1 or more seasons.
 
 ### When will I hear back about my application?
 Usually within a week. If you do not receive a reply, you probably forgot to put a contact method in your app. feel free to submit another app, and be sure to put some way to contact you.
