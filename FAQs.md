@@ -49,6 +49,7 @@ Here are just a few:
 * Loot chests contain unique loot for every player.
 * Wolves/Cats/Foxes spawn with two traits each, ranging from increased health to the ability to shoot fire. They can be leveled up to Lv.100 and are rideable, among other things.
 * Shadow Realm -- the super tough, custom end-game dimension, ft. custom structures, custom items, and a custom enchantment system. Full ProtIV diamond armor is a bare minimum to have any chance of survival.
+* The Ender Dragon fight is a Raid. There's secret mechanics. You can't solo it.
 * A heavily custom Mob Arena, a choose-a-class PvE battle arena, complete with abilities.
 * A bunch of Runescape references.
 * Many more! Scroll through this wiki to find out!
