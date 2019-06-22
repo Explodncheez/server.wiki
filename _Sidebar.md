@@ -25,7 +25,7 @@
 * [Pet Insurance](https://github.com/Explodncheez/server/wiki/Pet-Insurance)
 * **Quests**
   * [Overview](https://github.com/Explodncheez/server/wiki/Quests)
-  * [Rewards](https://github.com/Explodncheez/server/wiki/Quest-Rewards)
+  * [Shop Rewards](https://github.com/Explodncheez/server/wiki/Quest-Shop-Rewards)
 * **Bosses**
   * [Overview](https://github.com/Explodncheez/server/wiki/Bosses)
   * **Boss List**
