@@ -42,7 +42,7 @@
 | ![](https://lh5.googleusercontent.com/pMWR0C-4y3WW0Khw79A-y7DxNDcxfvzDYk8xkgKS14tPDpmFLwoyCog6v7mmczjjE3DHKFAaT4CE-75OA-c5ngFKvlkBfgIk5zSI0GCtqpHp6IUfdAeoyrSRmDld_vWsUeMcKXiR) | **Upgrade Spirit Shield** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Blessed Spirit Shield <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Sigil <br> Increases the stats of the [Blessed Spirit Shield](https://github.com/Explodncheez/server/wiki/Spirit-Shields) and adds a special effect. |
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 
 |![](https://github.com/Explodncheez/server/blob/master/images/petinsurance.PNG?raw=true) |**Insurance Papers** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 4 x Paper (shapeless) <br> Right click on a pet to insure it. See [Pet Insurance](https://github.com/Explodncheez/server/wiki/Pet-Insurance) |
-|![](https://github.com/Explodncheez/server/blob/master/images/rawegg.PNG?raw=true) |**Raw Egg** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Bowl <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Egg <br> Cook into furnace to make Scrambled Egg (stacks to 16) |
+|![](https://github.com/Explodncheez/server/blob/master/images/rawegg.PNG?raw=true) |**Raw Egg** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Bowl <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Egg <br> Restores 1 hunger with 0.6 saturation. Cook into furnace to make Scrambled Egg (stacks to 16) |
 
 
 | Furnace Recipe | Item |
@@ -50,6 +50,7 @@
 | ![](https://lh4.googleusercontent.com/MoH2e9Rc-45Fu266SvQ_mpqyHl52P-XwfuJC_ynDT3odN-ZjXFmNQLCP-jdr3mt9NukWBjtLPfMVO5M483oLN6kd6n7bbmBd53m7sU-9Q2iInypY511besofO-Mp0xLPLOlZxBH_) | **Dark Glass** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Dark Sand <br> Used to craft Potion Flasks. |
 | ![](https://lh6.googleusercontent.com/ErW23vjJyGx_fXM6GKvZHwToeoiHEMR0VRFkDethSz1eL2wSLU403kGR_ocR81HaJapIc8edDzgBEOxkf9aQQ_kqYuNgz_jWGTFHcXgXlzgXirjp1lqry74Hbj1-mUUdUkwVBhMq) | **Diamond Dust** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Diamond Tool / Armor |
 | ![](https://lh6.googleusercontent.com/2BUSM1np3VLQeZWuP_TxGY2wKVYsnmukCOzvPwjIlKOfY6yZCK_fJRZRiszS2FOrCt0zXZnmFS4OLPmUcokKLRZahgR6D1IKgwVEaVwLN5-8HFoMqIkvQL1QZADOXUymUjT89_If) | **Melt Horse Armor** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Horse Armor |
+|![](https://github.com/Explodncheez/server/blob/master/images/scrambledegg.png?raw=true) |**Scrambled Egg** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Raw Egg <br> Restore 4 hunger with 5 saturation |
 
 
 | Brewing Recipe | Item |
