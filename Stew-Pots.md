@@ -8,7 +8,8 @@ The Stuff (See [LOOT CHESTS](https://github.com/Explodncheez/server/wiki/Loot-Ch
 
 __The following items can be added to stews:__  
  *Added ingredients retain their potion effects; these effects do not stack. 
-
+ 
+this is uh broke for now, you can add most things though haha -Sonder
 ![](https://lh6.googleusercontent.com/nEx6IqkXXkueq4P-mqFhAzDOnz8tUX5sZv29ZBtjU1a4I8NmZ4RdZ9_LXpRuXN_vDYn_ITWrz79NcnDkBgxuP_RXw1LI0RCsBSzlYtqT)
 
 
