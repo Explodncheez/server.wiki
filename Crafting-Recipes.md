@@ -49,6 +49,7 @@
 |![](https://github.com/Explodncheez/server/blob/master/images/rawegg.PNG?raw=true) |**Raw Egg** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Bowl <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Egg <br> Restores 1 hunger with 0.6 saturation. Cook into furnace to make Scrambled Egg (stacks to 16) |
 |![](https://github.com/Explodncheez/server/blob/master/images/armorstandarms.PNG?raw=true) |**Armor Stand Arms** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 4 x Sticks<br> Right click armor stands with them to add arms to the stand. Customizable with the Wrench |
 | ![](https://github.com/Explodncheez/server/blob/master/images/Wrench.PNG?raw=true)| **Wrench** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 2 x Iron Ingot<br>&nbsp;&nbsp;&nbsp;&nbsp;• 1 x Tripwire Hook <br> Right click to set target and other options, then right click on an armor stand to rotate it into whatever pose you want. |
+| ![](https://github.com/Explodncheez/server/blob/master/images/stickcrafting.PNG?raw=true)|**Sticks** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 2 x Logs<br> Convenient crafting method, can use any logs, can mix two different logs even. |
 
 | Furnace Recipe | Item |
 | --- | --- |
