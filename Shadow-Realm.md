@@ -13,8 +13,7 @@ Oh, and did I mention, you can’t teleport into the Shadow Realm with a telepor
 * Mobs drop three times as much experience
 * Mining below layer 50 will have an increasingly higher chance to spawn Silverfish
 * Blocks brought from the Overworld cannot be placed
-* Rain is Acid Rain, and Snow is Hail. Both damage you if you’re not under cover.
-
+* Rain allows Drowned to spawn
 **Getting There**  
 To get to the Shadow Realm, you have to first craft a **Seed of Darkness** with **9 Nightmares,** and activate it by crafting the seed with three **Crystals** to create the **Bloom of Darkness** (see [CRAFTING](https://github.com/Explodncheez/server/wiki/Crafting-Recipes)). Since each Wither drops 3 Nightmares, a minimum of **3 Withers** must be killed to access the Shadow Realm.
 
