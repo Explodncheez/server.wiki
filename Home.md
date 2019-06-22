@@ -26,3 +26,4 @@
 **STATUS EFFECT: BLEED** deals 1 damage every 1.5 seconds. Bypasses all armor, enchantments, and potion effects. Mostly inflicted by Shadow Realm mobs (see SHADOW REALM), and can be cured with Bandages (see CRAFTING). |
 | **FOXES** are Tameable and have the same trait/level system as Wolves and Cats. |
 | **ENDERDRAGON** is MUCH harder and is no longer a complete joke. |
+| **CREEPER EXPLOSIONS** won't damage blocks within 250 blocks of spawn |
