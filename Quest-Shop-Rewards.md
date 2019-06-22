@@ -1,4 +1,4 @@
-![](https://github.com/Explodncheez/server/blob/master/images/questscreen2.PNG?raw=true)
+![](https://github.com/Explodncheez/server/blob/master/images/questshopscreen.PNG?raw=true)
 
 Spend your quest points (acquired from [QUESTS](https://github.com/Explodncheez/server/wiki/Quests)) on items that you can't get anywhere else! Ideally before they **disappear on new season start.**
 
