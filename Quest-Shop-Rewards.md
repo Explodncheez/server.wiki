@@ -6,7 +6,7 @@ Spend your quest points (acquired from [QUESTS](https://github.com/Explodncheez/
 
 | Icon  | Item  |  Description | Cost  |
 |---|---|---|---|
-| ![](https://github.com/Explodncheez/server/blob/master/images/q1.PNG?raw=true)  | Flextape  | Craft with an item to make the item unbreakable  |  200 |
+| ![](https://github.com/Explodncheez/server/blob/master/images/q1.PNG?raw=true)  | Flextape  | Craft with an item to make the item unbreakable  |  150 |
 | ![](https://github.com/Explodncheez/server/blob/master/images/q2.PNG?raw=true)  |  Your Head | Your own head. Not creepy at all  |  25 |
 | ![](https://github.com/Explodncheez/server/blob/master/images/q3.PNG?raw=true)  | 100 EXP  |  A tome worth 100 EXP <br> About enough for lvl 29-30 |  2 |
 | ![](https://github.com/Explodncheez/server/blob/master/images/q4.PNG?raw=true)  | 300 EXP  | A tome worth 300 EXP <br> About enough for lvl 27-30  |  5 |
