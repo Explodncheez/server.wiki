@@ -41,7 +41,7 @@
 | ![](https://lh4.googleusercontent.com/MJUcP-MHL6cgGd6-MK_IaWkAZ7N7lsQFPisng-5Kcivx6IA7ZelkZyV2FZD-a8BJ534nCyD0OY84X7Q08kYTGmYZe-2Rfz2zrPtnlGWMC655CeFVYvPTbcstZ2m0o5wETlDDUTOG) | **Blessed Spirit Shield** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Spirit Shield <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Holy Elixir <br> Increases the stats of the normal [Spirit Shield](https://github.com/Explodncheez/server/wiki/Spirit-Shields).
 | ![](https://lh5.googleusercontent.com/pMWR0C-4y3WW0Khw79A-y7DxNDcxfvzDYk8xkgKS14tPDpmFLwoyCog6v7mmczjjE3DHKFAaT4CE-75OA-c5ngFKvlkBfgIk5zSI0GCtqpHp6IUfdAeoyrSRmDld_vWsUeMcKXiR) | **Upgrade Spirit Shield** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Blessed Spirit Shield <br> &nbsp;&nbsp;&nbsp;&nbsp;• 1 x Sigil <br> Increases the stats of the [Blessed Spirit Shield](https://github.com/Explodncheez/server/wiki/Spirit-Shields) and adds a special effect. |
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| 
-|![](https://github.com/Explodncheez/server/blob/master/images/petinsurance.PNG?raw=true) |**Insurance Papers** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 4 x Paper <br> Right click on a pet to insure it. See [Pet Insurance](https://github.com/Explodncheez/server/wiki/Pet-Insurance) |
+|![](https://github.com/Explodncheez/server/blob/master/images/petinsurance.PNG?raw=true) |**Insurance Papers** <br> &nbsp;&nbsp;&nbsp;&nbsp;• 4 x Paper (shapeless) <br> Right click on a pet to insure it. See [Pet Insurance](https://github.com/Explodncheez/server/wiki/Pet-Insurance) |
 
 
 | Furnace Recipe | Item |
