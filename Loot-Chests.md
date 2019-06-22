@@ -1,6 +1,16 @@
 ![](https://lh6.googleusercontent.com/TD4DUMSv8QnMyCiaWQleNvB9zchQCIX4tVuQ9Mee8S943xXPj3EnNx4ZemkexcuvIUVDBZFDlO1hdtMqmGPT1QFjm8w77UCNbEg33h1l-uXn0f0J-zk9qZHkuc1eq7rgJO2pLA0J) <br>
 ## Loot Chests
-Loot chests in dungeons, mineshafts, nether forts, etc. are **unbreakable** and contain **unique loot for each player.** <br> (i.e. EACH player gets their own set of loot from EACH chest)
+Loot chests in dungeons, mineshafts, nether forts, etc. are **unbreakable** and contain **unique loot for each player.** <br> (i.e. EACH player gets their own set of loot from EACH chest)  
+Loot Chests give you a chance boost for unique items depending on how many players are nearby. Hence, exploring and looting chests as a group improves your odds of finding good loot. Only players who have not looted said chest, or have only recently looted said chest will be counted towards the boost. Boost is as such:  
+3 players: +1%  
+4 players: +3.2%  
+5 players: +6.4%  
+6 players: +10.5%  
+7 players: +15.4%  
+8 players: +21.0%  
+9 players: +27.3%  
+10 players: +34.3%  
+11+ players: +40.0%  
 
 ### Special Loot
 | Icon | Item | Source | Description |
