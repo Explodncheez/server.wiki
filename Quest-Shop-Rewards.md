@@ -14,5 +14,6 @@ Spend your quest points (acquired from [QUESTS](https://github.com/Explodncheez/
 | ![](https://github.com/Explodncheez/server/blob/master/images/q6.PNG?raw=true)  | 4 x Magic Paper  |  4 Magic Papers. Allows any image online to be turned into in-game maps. Larger images require more Magic Paper to print | 20  |
 | ![](https://github.com/Explodncheez/server/blob/master/images/q7.PNG?raw=true)  | 25 x Magic Paper | 25 Magic Papers. Allows any image online to be turned into in-game maps. Larger images require more Magic Paper to print  | 100  |
 | ![](https://github.com/Explodncheez/server/blob/master/images/q8.PNG?raw=true)  |  Trails |  Permanently unlocks a trail (/trails) | 50  |
+|![](https://github.com/Explodncheez/server/blob/master/images/jarofnuts.PNG?raw=true) |Jar of Nuts |Allows the utilization of the secret nut power | 69|
 
 **Tip:** Magic Paper can be spawned and used in creative, test your images there!
