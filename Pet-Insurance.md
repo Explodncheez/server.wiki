@@ -1,1 +1,3 @@
-pet safe good
+![](https://github.com/Explodncheez/server/blob/master/images/petinsurance.PNG?raw=true) (shapeless crafting)
+
+You can "insure" up to 7 wolves/cats/foxes (not parrots or horses yet) in digital form by right clicking on them with Insurance Papers. The item is not used up. Insured pets, should they ever get eaten by world glitch, can be respawned at any time by right clickinng some Insurance Papers and selecting them from the GUI. If they still exist in the world, you will not be able to respawn them. If two of the same pet should be in the world at the same time, the oldest one is removed immediately and without warning.
