@@ -22,6 +22,7 @@
 * [Lodestones](https://github.com/Explodncheez/server/wiki/Lodestones)
 * [Stew Pots](https://github.com/Explodncheez/server/wiki/Stew-Pots)
 * [Power Tools](https://github.com/Explodncheez/server/wiki/Power-Tools)
+* [Pet Insurance](https://github.com/Explodncheez/server/wiki/Pet-Insurance)
 * **Quests**
   * [Overview](https://github.com/Explodncheez/server/wiki/Quests)
   * [Rewards](https://github.com/Explodncheez/server/wiki/Quest-Rewards)
