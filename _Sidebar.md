@@ -51,6 +51,7 @@
   * [Item Disassembly Table](https://github.com/Explodncheez/server/wiki/Disassemble-Table)
   * [List of Scraps](https://github.com/Explodncheez/server/wiki/Scrap-List)
   * [List of Augments](https://github.com/Explodncheez/server/wiki/List-of-Augments)
+  * [Scrap-to-Augment Table](https://github.com/Explodncheez/server/wiki/Scrap-to-Augments)
 * **Mob Arena**
   * [Overview](https://github.com/Explodncheez/server/wiki/Mob-Arena-Overview)
   * [Rewards](https://github.com/Explodncheez/server/wiki/Mob-Arena-Rewards)
