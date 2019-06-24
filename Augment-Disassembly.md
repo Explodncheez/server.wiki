@@ -5,50 +5,50 @@ When disassembling augmented items, there is a small chance that some extra scra
 | Aftershock | • Explosive<br>• Unstable<br>• Destructive |
 | Amphibious | • Aqueous |
 | Anti-fire | • Infernal |
-| Poison Purge | • Glistening<br>• Ender<br>• Noxious |
-| Aqua Affinity | • Aquamarine<br>• Aqueous<br>• Fishy |
-| Biting | • Powerful<br>• Explosive<br>• Destructive<br>• Undead<br>• Heroic<br>• Efficient<br>• Blade<br>• Brutal |
-| Sharpened | • Junk<br>• Powerful<br>• Explosive<br>• Spiky<br>• Basic<br>• Undead<br>• Heroic<br>• Blade |
-| Flimsy | • Electric<br>• Heroic<br>• Light<br>• Blade |
-| Blunted | • Junk<br>• Electric<br>• Basic<br>• Unstable<br>• Heroic<br>• Light<br>• Blade |
+| Poison Purge | • Ender<br>• Noxious<br>• Glistening |
+| Aqua Affinity | • Aqueous<br>• Fishy<br>• Aquamarine |
+| Biting | • Undead<br>• Heroic<br>• Explosive<br>• Efficient<br>• Brutal<br>• Blade<br>• Powerful<br>• Destructive |
+| Sharpened | • Undead<br>• Heroic<br>• Explosive<br>• Junk<br>• Basic<br>• Blade<br>• Powerful<br>• Spiky |
+| Flimsy | • Electric<br>• Gambler<br>• Light<br>• Heroic<br>• Blade |
+| Blunted | • Electric<br>• Gambler<br>• Light<br>• Heroic<br>• Junk<br>• Basic<br>• Blade<br>• Unstable |
 | Superheat | • Infernal<br>• Draconic |
-| Bug Squisher | • Powerful<br>• Webbed<br>• Basic<br>• Bulky<br>• Heroic<br>• Noxious<br>• Brutal |
-| Arachnaphobia | • Slimy<br>• Webbed<br>• Basic<br>• Holey<br>• Heroic<br>• Noxious<br>• Dark |
-| Frost | • Slimy<br>• Chilled<br>• Stunning |
-| Benightment | • Tainted<br>• Unstable<br>• Dark |
-| Protection Explosions | • Explosive<br>• Bulky<br>• Unstable<br>• Tough |
+| Bug Squisher | • Heroic<br>• Bulky<br>• Basic<br>• Brutal<br>• Noxious<br>• Webbed<br>• Powerful |
+| Arachnaphobia | • Holey<br>• Gambler<br>• Heroic<br>• Slimy<br>• Basic<br>• Dark<br>• Noxious<br>• Webbed |
+| Frost | • Stunning<br>• Slimy<br>• Chilled |
+| Benightment | • Tainted<br>• Dark<br>• Unstable |
+| Protection Explosions | • Tough<br>• Explosive<br>• Bulky<br>• Unstable |
 | Bound* | • Soul |
 | Channeling | • Electric<br>• Poseidon |
-| Clear Minded* | • Soul<br>• Ethereal<br>• Hallowed |
-| Cleave | • Bulky<br>• Unstable<br>• Brutal |
-| Corrosive | • Tainted<br>• Undead<br>• Dark |
-| Cushion | • Soft<br>• Slimy<br>• Light |
+| Clear Minded* | • Ethereal<br>• Hallowed<br>• Soul |
+| Cleave | • Bulky<br>• Brutal<br>• Unstable |
+| Corrosive | • Undead<br>• Tainted<br>• Dark |
+| Cushion | • Light<br>• Slimy<br>• Soft |
 | Conflagrate* | • Infernal<br>• Draconic |
-| Deluge | • Aquamarine<br>• Poseidon<br>• Aqueous |
-| Depth Strider | • Aquamarine<br>• Poseidon<br>• Aqueous<br>• Sleek |
+| Deluge | • Aqueous<br>• Aquamarine<br>• Poseidon |
+| Depth Strider | • Aqueous<br>• Aquamarine<br>• Sleek<br>• Poseidon |
 | Dolphin | • Poseidon |
-| Efficiency | • Powerful<br>• Enhancing<br>• Efficient<br>• Tough<br>• Golden<br>• Precise |
+| Efficiency | • Golden<br>• Tough<br>• Enhancing<br>• Constructive<br>• Efficient<br>• Precise<br>• Powerful |
 | Enderbane | • Ender |
-| Enlightenment | • Ethereal<br>• Hallowed<br>• Bright |
+| Enlightenment | • Constructive<br>• Ethereal<br>• Hallowed<br>• Bright |
 | Explosive Arrow | • Explosive<br>• Destructive |
 | Vitality | • Salubrious<br>• Regenerative |
-| Gorge | • Salubrious<br>• Edible |
-| Feather Falling | • Soft<br>• Light |
-| Firework | • Glistening<br>• Colorful<br>• Ironic |
+| Gorge | • Constructive<br>• Salubrious<br>• Edible |
+| Feather Falling | • Light<br>• Soft |
+| Firework | • Colorful<br>• Glistening<br>• Ironic |
 | Fire Aspect | • Infernal<br>• Draconic |
-| Protection Fire | • Chilled<br>• Infernal<br>• Aqueous<br>• Draconic |
-| Fish Grinder | • Aqueous<br>• Inception<br>• Efficient |
+| Protection Fire | • Aqueous<br>• Infernal<br>• Draconic<br>• Chilled |
+| Fish Grinder | • Aqueous<br>• Efficient<br>• Inception |
 | Flame | • Infernal<br>• Draconic |
-| Flammable | • Soft<br>• Infernal<br>• Ironic |
-| Flux | • Explosive<br>• Bulky<br>• Unstable<br>• Efficient |
-| Fortune | • Valuable<br>• Lucky<br>• Golden |
-| Fragile | • Dextrous<br>• Explosive<br>• Chilled<br>• Ethereal<br>• Webbed<br>• Basic<br>• Decayed<br>• Inception<br>• Destructive<br>• Ender<br>• Light<br>• Ironic |
+| Flammable | • Infernal<br>• Soft<br>• Ironic |
+| Flux | • Explosive<br>• Bulky<br>• Efficient<br>• Unstable<br>• Destructive |
+| Fortune | • Golden<br>• Lucky<br>• Valuable |
+| Fragile | • Decayed<br>• Explosive<br>• Ender<br>• Dextrous<br>• Inception<br>• Webbed<br>• Gambler<br>• Light<br>• Ethereal<br>• Basic<br>• Chilled<br>• Ironic<br>• Destructive |
 | Fragmentation | • Explosive<br>• Unstable |
 | Freedom | • Salubrious<br>• Deflecting<br>• Impenetrable |
 | Frost Walker | • Chilled |
-| Gleam* | • Glistening<br>• Hallowed<br>• Bright<br>• Golden |
+| Gleam* | • Golden<br>• Hallowed<br>• Bright<br>• Glistening |
 | Goring | • Brutal |
-| Hallowed | • Glistening<br>• Ethereal<br>• Hallowed<br>• Undead |
+| Hallowed | • Undead<br>• Ethereal<br>• Hallowed<br>• Glistening |
 | Hammerhead | • Bulky |
 | Harpooning | • Aquamarine<br>• Poseidon |
 | Heal | • Salubrious<br>• Regenerative |
@@ -56,63 +56,63 @@ When disassembling augmented items, there is a small chance that some extra scra
 | Heal Other | • Salubrious<br>• Regenerative |
 | Hot Rod | • Infernal<br>• Draconic |
 | Humidify* | • Aqueous |
-| Ice Aspect | • Chilled<br>• Stunning |
+| Ice Aspect | • Stunning<br>• Chilled |
 | Immolate | • Infernal<br>• Draconic |
-| Impaling | • Basic<br>• Aqueous |
-| Inaccurate | • Junk<br>• Unstable<br>• Destructive<br>• Light |
-| Inefficient | • Junk<br>• Electric<br>• Basic<br>• Infernal<br>• Decayed<br>• Bright<br>• Tainted<br>• Bulky<br>• Inception<br>• Ender<br>• Ironic<br>• Golden |
+| Impaling | • Aqueous<br>• Basic |
+| Inaccurate | • Gambler<br>• Light<br>• Junk<br>• Unstable<br>• Destructive |
+| Inefficient | • Decayed<br>• Golden<br>• Electric<br>• Infernal<br>• Ender<br>• Inception<br>• Gambler<br>• Junk<br>• Bulky<br>• Bright<br>• Tainted<br>• Basic<br>• Ironic |
 | Infinity | • Hallowed<br>• Ender<br>• Efficient |
-| Insanity* | • Decayed<br>• Tainted<br>• Undead<br>• Dark |
+| Insanity* | • Decayed<br>• Undead<br>• Tainted<br>• Dark |
 | Inspect | • Electric<br>• Inception |
-| Instability* | • Explosive<br>• Unstable<br>• Destructive<br>• Ender |
-| Insulation* | • Soft<br>• Infernal |
-| Knockback | • Bulky<br>• Blade<br>• Brutal |
-| Longshot | • Powerful<br>• Precise |
-| Looting | • Valuable<br>• Lucky |
+| Instability* | • Gambler<br>• Explosive<br>• Ender<br>• Unstable<br>• Destructive |
+| Insulation* | • Infernal<br>• Soft |
+| Knockback | • Bulky<br>• Brutal<br>• Blade |
+| Longshot | • Precise<br>• Powerful |
+| Looting | • Lucky<br>• Valuable |
 | Loyalty | • Slimy<br>• Ironic |
-| Luck of the Sea | • Valuable<br>• Lucky<br>• Fishy |
-| Lure | • Aquamarine<br>• Sleek<br>• Lucky<br>• Fishy |
-| Masochistic | • Ironic<br>• Brutal |
-| Magebane | • Powerful<br>• Tainted<br>• Brutal |
-| Master Baiter | • Aqueous<br>• Valuable<br>• Efficient<br>• Ironic<br>• Sleek<br>• Lucky |
+| Luck of the Sea | • Fishy<br>• Lucky<br>• Valuable |
+| Lure | • Fishy<br>• Aquamarine<br>• Lucky<br>• Sleek |
+| Masochistic | • Brutal<br>• Ironic |
+| Magebane | • Tainted<br>• Brutal<br>• Powerful |
+| Master Baiter | • Aqueous<br>• Lucky<br>• Valuable<br>• Efficient<br>• Ironic<br>• Sleek |
 | Constitution | • Salubrious<br>• Regenerative |
 | Lifeless | • Unstable |
 | Mole | • Undead |
-| Encumber | • Slimy<br>• Edible<br>• Chilled<br>• Stunning<br>• Bulky<br>• Metallic |
-| Agile | • Dextrous<br>• Light<br>• Sleek |
-| Phoenix Fury | • Soul<br>• Hallowed |
+| Encumber | • Stunning<br>• Slimy<br>• Bulky<br>• Edible<br>• Metallic<br>• Chilled |
+| Agile | • Light<br>• Dextrous<br>• Sleek |
+| Phoenix Fury | • Hallowed<br>• Soul |
 | Piercing | • Holey<br>• Precise |
-| Pin Down | • Chilled<br>• Webbed<br>• Bulky |
-| Poisonous | • Webbed<br>• Decayed<br>• Ender<br>• Noxious<br>• Dark |
-| Power | • Powerful<br>• Explosive<br>• Basic<br>• Brutal |
+| Pin Down | • Bulky<br>• Chilled<br>• Webbed |
+| Poisonous | • Decayed<br>• Ender<br>• Dark<br>• Noxious<br>• Webbed |
+| Power | • Explosive<br>• Basic<br>• Brutal<br>• Powerful |
 | Protection Projectile | • Holey<br>• Tough |
-| Prospect | • Electric<br>• Inception<br>• Golden |
-| Protection | • Soft<br>• Basic<br>• Deflecting<br>• Regenerative<br>• Impenetrable<br>• Tough<br>• Metallic |
+| Prospect | • Golden<br>• Electric<br>• Inception |
+| Protection | • Tough<br>• Basic<br>• Regenerative<br>• Deflecting<br>• Metallic<br>• Soft<br>• Impenetrable |
 | Punch | • Holey<br>• Bulky |
-| Quenching* | • Chilled<br>• Aqueous |
-| Quick Slash | • Destructive<br>• Blade<br>• Brutal |
+| Quenching* | • Aqueous<br>• Chilled |
+| Quick Slash | • Brutal<br>• Blade<br>• Destructive |
 | Recoil | • Bulky<br>• Brutal |
 | Absolute Zero* | • Chilled |
-| Respiration | • Aquamarine<br>• Poseidon<br>• Aqueous |
-| Retribution | • Soul<br>• Deflecting<br>• Undead<br>• Brutal |
-| Riptide | • Aquamarine<br>• Poseidon<br>• Aqueous |
+| Respiration | • Aqueous<br>• Aquamarine<br>• Poseidon |
+| Retribution | • Undead<br>• Soul<br>• Brutal<br>• Deflecting |
+| Riptide | • Aqueous<br>• Aquamarine<br>• Poseidon |
 | Roped Arrow | • Webbed<br>• Sleek |
-| Salvation | • Soul<br>• Deflecting<br>• Lucky |
+| Salvation | • Lucky<br>• Soul<br>• Deflecting |
 | Satiation | • Salubrious<br>• Edible |
-| Silk Touch | • Soft<br>• Ethereal |
-| Smiteful | • Powerful<br>• Basic<br>• Hallowed<br>• Bright<br>• Undead<br>• Heroic<br>• Brutal |
-| Nyctophobia | • Basic<br>• Decayed<br>• Tainted<br>• Undead<br>• Heroic<br>• Ironic<br>• Dark |
-| Snapshot | • Dextrous<br>• Holey |
-| Sneak | • Dextrous<br>• Ethereal<br>• Light |
-| Snipe | • Powerful<br>• Precise<br>• Brutal |
-| Soft Impact | • Junk<br>• Soft<br>• Slimy<br>• Light<br>• Blade |
-| Soul Split | • Soul<br>• Hallowed<br>• Tainted |
-| Stomp | • Explosive<br>• Deflecting<br>• Bulky<br>• Unstable |
-| Sweeping Edge | • Dextrous<br>• Powerful<br>• Explosive<br>• Blade |
-| Thorns | • Spiky<br>• Deflecting<br>• Brutal |
-| Unbreaking | • Impenetrable<br>• Enhancing<br>• Tough<br>• Metallic |
-| Venom | • Webbed<br>• Decayed<br>• Ender<br>• Noxious<br>• Dark |
-| Regenerative | • Soul<br>• Salubrious<br>• Hallowed |
-| Waterproof* | • Aquamarine<br>• Aqueous<br>• Deflecting<br>• Impenetrable |
+| Silk Touch | • Ethereal<br>• Soft |
+| Smiteful | • Undead<br>• Heroic<br>• Hallowed<br>• Bright<br>• Basic<br>• Brutal<br>• Powerful |
+| Nyctophobia | • Decayed<br>• Undead<br>• Gambler<br>• Heroic<br>• Tainted<br>• Basic<br>• Dark<br>• Ironic |
+| Snapshot | • Holey<br>• Dextrous |
+| Sneak | • Light<br>• Ethereal<br>• Dextrous |
+| Snipe | • Brutal<br>• Precise<br>• Powerful |
+| Soft Impact | • Light<br>• Slimy<br>• Junk<br>• Blade<br>• Soft |
+| Soul Split | • Hallowed<br>• Soul<br>• Tainted |
+| Stomp | • Explosive<br>• Bulky<br>• Deflecting<br>• Unstable |
+| Sweeping Edge | • Explosive<br>• Dextrous<br>• Blade<br>• Powerful |
+| Thorns | • Brutal<br>• Deflecting<br>• Spiky |
+| Unbreaking | • Tough<br>• Enhancing<br>• Constructive<br>• Metallic<br>• Impenetrable |
+| Venom | • Decayed<br>• Ender<br>• Dark<br>• Noxious<br>• Webbed |
+| Regenerative | • Hallowed<br>• Salubrious<br>• Soul |
+| Waterproof* | • Aqueous<br>• Aquamarine<br>• Deflecting<br>• Impenetrable |
 | Wisdom | • Hallowed |
-| Wrath | • Soul<br>• Unstable<br>• Destructive<br>• Undead<br>• Brutal |
+| Wrath | • Undead<br>• Soul<br>• Brutal<br>• Unstable<br>• Destructive |
