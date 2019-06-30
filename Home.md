@@ -27,3 +27,4 @@
 | **FOXES** are Tameable and have the same trait/level system as Wolves and Cats. |
 | **ENDERDRAGON** is MUCH harder and is no longer a complete joke. |
 | **CREEPER EXPLOSIONS** won't damage blocks within 250 blocks of spawn |
+| **BOWS** can have Infinity and Mending enchanted on them |
