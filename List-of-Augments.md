@@ -104,7 +104,7 @@
 | Snapshot | Bows | 2 | **Ability:** Left click to instantly fire an arrow.<br>**Cooldown:** 15 (-6) seconds | \| Dextrous  \|  Holey  \|  Sleek  \| |
 | Sneak | Boots | 1 | You are untargetable by mobs while sneaking. Does not cancel existing aggression. Clicking will disable the effect for 10 seconds. | \| Dextrous  \|  Ethereal  \|  Light  \| |
 | Snipe | Bows | 4 | **Ability:** Left click to prepare. Your next shot will deal (25 + 25 * LVL)% extra damage.<br>**Cooldown:** 12 seconds | \| Dextrous  \|  Powerful  \|  Sleek  \|  Precise  \|  Brutal  \| |
-| Soft Impact | Melee Weapons | 4 | Same as vanilla. | \| Junk  \|  Slimy  \|  Soft  \|  Light  \|  Blade  \| |
+| Soft Impact | Melee Weapons | 4 | Decreases knockback. | \| Junk  \|  Slimy  \|  Soft  \|  Light  \|  Blade  \| |
 | Soul Split | Melee Weapons | 3 | (LVL / 10) chance to heal by 25% of damage dealt. | \| Soul  \|  Hallowed  \|  Tainted  \| |
 | Stomp | Boots | 3 | Falling onto a valid target defers (LVL x 34%) of the fall damage to them. | \| Explosive  \|  Deflecting  \|  Bulky  \|  Unstable  \| |
 | Superheat | Tools | 1 | Smeltable items (ores, logs, sand, etc) are automatically smelted as you collect them. | \| Infernal  \|  Draconic  \| |
