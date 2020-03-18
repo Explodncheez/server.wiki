@@ -1,5 +1,5 @@
 
-### Armor
+## Armor
 
 | Augment | Target | Max Level | Effect | Scrap Possibilities upon Disassembly |
 | :----------: | :---: | :---: | ------------------------ | :--------------------: |
@@ -62,6 +62,8 @@
 | Blunted | Tools And Weapons And Tridents | 10 | Decreases melee damage by 0.5 for the 1st level, and 0.5 for each additional level. | \| Junk  \|  Electric  \|  Basic  \|  Unstable  \|  Light  \|  Blade  \| |
 | Bug Squisher | Tools And Weapons And Tridents | 10 | Increases melee damage against spiders by 2.5 for each level. | \| Powerful  \|  Basic  \|  Bulky  \|  Brutal  \| |
 | Deluge | Tools And Weapons | 3 | **Ability:** Drops (10 x LVL) water drops at target location. Each drop deals 3 damage and inflicts Slow III for 4 seconds.<br>**Cooldown:** 33 (-3) seconds. | \| Powerful  \|  Aqueous  \|  Enhancing  \| |
+| Firework | Tools And Weapons | 3 | **Ability:** Launches (LVL) random fireworks.<br>**Cooldown:** 10.0 seconds | \| Glistening  \|  Colorful  \|  Ironic  \| |
+| Flimsy | Tools And Weapons | 10 | Decreases melee damage by 5% for each level. | \| Electric  \|  Light  \|  Blade  \| |
 | Freedom | Tools And Weapons | 3 | **Ability:** Relieves you of all negative effects. Also grants Fire Resistance for (LVL - 1) x 5 seconds.<br>**Cooldown:** 35.0 (-5.0) seconds. | \| Salubrious  \|  Deflecting  \|  Impenetrable  \| |
 | Heal Group | Tools And Weapons | 3 | **Ability:** Heals yourself and all nearby players for (2 x LVL) health.<br>**Cooldown:** 28 seconds. | \| Salubrious  \|  Regenerative  \| |
 | Heal Other | Tools And Weapons | 3 | **Ability:** Heals another player for (2 x LVL) health.<br>**Cooldown:** 16 seconds. | \| Salubrious  \|  Regenerative  \| |
@@ -70,21 +72,27 @@
 | Nyctophobia | Tools And Weapons And Tridents* | 10 | Decreases melee damage against undead by 1.25 per level. | \| Basic  \|  Decayed  \|  Tainted  \|  Undead  \|  Ironic  \|  Dark  \| |
 | Sharpened | Tools And Weapons And Tridents* | 10 | Increases melee damage by 1 for the 1st level, and 0.5 for each additional level. | \| Junk  \|  Powerful  \|  Explosive  \|  Spiky  \|  Basic  \|  Undead  \|  Blade  \| |
 | Smiteful | Tools And Weapons And Tridents* | 10 | Increases melee damage against undead mobs by 2.5 for each level. | \| Powerful  \|  Basic  \|  Hallowed  \|  Bright  \|  Undead  \|  Brutal  \| |
-| Soft Impact | Melee Weapons | 4 | Decreases knockback. | \| Junk  \|  Slimy  \|  Soft  \|  Light  \|  Blade  \| |
 | Wisdom | Tools And Weapons | 1 | Increases mob EXP drops by 33%, rounded up. | \| Hallowed  \| |
 
 
 ## Just Weapons
 | Augment | Target | Max Level | Effect | Scrap Possibilities upon Disassembly |
 | :----------: | :---: | :---: | ------------------------ | :--------------------: |
-| Firework | Tools And Weapons | 3 | **Ability:** Launches (LVL) random fireworks.<br>**Cooldown:** 10.0 seconds | \| Glistening  \|  Colorful  \|  Ironic  \| |
-| Flimsy | Tools And Weapons | 10 | Decreases melee damage by 5% for each level. | \| Electric  \|  Light  \|  Blade  \| |
 | Aftershock | Weapons | 4 | 	Upon killing a mob, has a (LVL x 5%) chance to create an explosion for (110% + LVL x 10%) weapon damage and a radius of (3 + LVL x 0.5) blocks. | \| Explosive  \|  Unstable  \| |
 | Enderbane | Weapons | 3 | Increases melee damage against Enderman, Ender Dragon, and Endermites by 10% per level. | \| Ender  \| |
 | Fire Aspect | Weapons | 2 | Same as vanilla.<br>You cannot have Fire and Ice Aspect on the same item. | \| Infernal  \|  Draconic  \| |
 | Knockback | Weapons | 3 | Same as Vanilla. | \| Bulky  \|  Blade  \|  Brutal  \| |
 | Looting | Weapons | 3 | Same as vanilla. | \| Valuable  \| |
+
+
+## Melee Weapons only
+| Augment | Target | Max Level | Effect | Scrap Possibilities upon Disassembly |
+| :----------: | :---: | :---: | ------------------------ | :--------------------: |
+| Cleave | Melee Weapons | 3 | Your attacks cleave through opponents, dealing (LVL x 25%) damage to mobs within (LVL) blocks of your target. | \| Bulky  \|  Unstable  \|  Destructive  \|  Brutal  \| |
 | Sweeping Edge | Weapons | 3 | Same as vanilla. | \| Dextrous  \|  Powerful  \|  Explosive  \|  Blade  \| |
+| Soft Impact | Melee Weapons | 4 | Decreases knockback. | \| Junk  \|  Slimy  \|  Soft  \|  Light  \|  Blade  \| |
+| Soul Split | Melee Weapons | 3 | (LVL / 10) chance to heal by 25% of damage dealt. | \| Soul  \|  Hallowed  \|  Tainted  \| |
+
 
 ## Just Tools
 | Augment | Target | Max Level | Effect | Scrap Possibilities upon Disassembly |
@@ -125,20 +133,11 @@
 | Snapshot | Bows | 2 | **Ability:** Left click to instantly fire an arrow.<br>**Cooldown:** 15 (-6) seconds | \| Dextrous  \|  Holey  \|  Sleek  \| |
 | Snipe | Bows | 4 | **Ability:** Left click to prepare. Your next shot will deal (25 + 25 * LVL)% extra damage.<br>**Cooldown:** 12 seconds | \| Dextrous  \|  Powerful  \|  Sleek  \|  Precise  \|  Brutal  \| |
 
-## Fishing Rods (the best ones)
+## Fishing Rods 
 | Augment | Target | Max Level | Effect | Scrap Possibilities upon Disassembly |
 | :----------: | :---: | :---: | ------------------------ | :--------------------: |
 | Fish Grinder | Fishing Rods | 2 | Turns fish and junk items caught into (4 + level x 2) xp.<br>You cannot have Fish Grinder and Master Baiter on the same item. | \| Efficient  \| |
-| Hot Rod ;)| Fishing Rods | 1 | Cooks the fish you catch.<br>Conflicts with Fish Grinder. | \| Infernal  \|  Draconic  \| |
+| Hot Rod | Fishing Rods | 1 | Cooks the fish you catch.<br>Conflicts with Fish Grinder. | \| Infernal  \|  Draconic  \| |
 | Luck of the Sea | Fishing Rods | 3 | Same as vanilla. | \| Valuable  \|  Fishy  \| |
 | Lure | Fishing Rods | 3 | Same as vanilla. | \| Sleek  \|  Fishy  \| |
-| Master Baiter ;) | Fishing Rods | 3 | (LVL x 20%) chance to double your catch.<br>You cannot have Master Baiter and Fish Grinder on the same item. | \| Aqueous  \|  Valuable  \|  Efficient  \|  Ironic  \|  Sleek  \| |
-
-
-
-
-
-
-
-
-
+| Master Baiter | Fishing Rods | 3 | (LVL x 20%) chance to double your catch.<br>You cannot have Master Baiter and Fish Grinder on the same item. | \| Aqueous  \|  Valuable  \|  Efficient  \|  Ironic  \|  Sleek  \| |
