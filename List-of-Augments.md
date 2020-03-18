@@ -125,14 +125,14 @@
 | Snapshot | Bows | 2 | **Ability:** Left click to instantly fire an arrow.<br>**Cooldown:** 15 (-6) seconds | \| Dextrous  \|  Holey  \|  Sleek  \| |
 | Snipe | Bows | 4 | **Ability:** Left click to prepare. Your next shot will deal (25 + 25 * LVL)% extra damage.<br>**Cooldown:** 12 seconds | \| Dextrous  \|  Powerful  \|  Sleek  \|  Precise  \|  Brutal  \| |
 
-## Fishing rods (the best ones)
+## Fishing Rods (the best ones)
 | Augment | Target | Max Level | Effect | Scrap Possibilities upon Disassembly |
 | :----------: | :---: | :---: | ------------------------ | :--------------------: |
 | Fish Grinder | Fishing Rods | 2 | Turns fish and junk items caught into (4 + level x 2) xp.<br>You cannot have Fish Grinder and Master Baiter on the same item. | \| Efficient  \| |
-| Hot Rod | Fishing Rods | 1 | Cooks the fish you catch.<br>Conflicts with Fish Grinder. | \| Infernal  \|  Draconic  \| |
+| Hot Rod ;)| Fishing Rods | 1 | Cooks the fish you catch.<br>Conflicts with Fish Grinder. | \| Infernal  \|  Draconic  \| |
 | Luck of the Sea | Fishing Rods | 3 | Same as vanilla. | \| Valuable  \|  Fishy  \| |
 | Lure | Fishing Rods | 3 | Same as vanilla. | \| Sleek  \|  Fishy  \| |
-| Master Baiter | Fishing Rods | 3 | (LVL x 20%) chance to double your catch.<br>You cannot have Master Baiter and Fish Grinder on the same item. | \| Aqueous  \|  Valuable  \|  Efficient  \|  Ironic  \|  Sleek  \| |
+| Master Baiter ;) | Fishing Rods | 3 | (LVL x 20%) chance to double your catch.<br>You cannot have Master Baiter and Fish Grinder on the same item. | \| Aqueous  \|  Valuable  \|  Efficient  \|  Ironic  \|  Sleek  \| |
 
 
 
