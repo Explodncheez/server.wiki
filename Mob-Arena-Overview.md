@@ -22,16 +22,23 @@ Nether biome, has some chests. Expect creeper waves and multiple "Bomby" boss wa
 ## MA 3
 Tight prison area, has some chests. Normal mobs with witches, blazes, and ghasts. Roofs can be climbed, but mob spawns there and many can hit you.
 
-## MA 4 Library like building with courtyard, low chest loot. Normal mobs with some charged creeper waves. Lots of area to move.
+## MA 4
+Library like building with courtyard, low chest loot. Normal mobs with some charged creeper waves. Lots of area to move.
 
-## MA 5 Round courtyard with fountain, no chest loot. Any enemy can appear. Random waves, random boss appearances, random upgrades, good luck.
+## MA 5 
+Round courtyard with fountain, no chest loot. Any enemy can appear. Random waves, random boss appearances, random upgrades, good luck.
 
-## MA 6 Desert temple, with some chests. Hillside can be held, thin bridge can help you lose mobs. The sphinx is a popular tourist attraction. 
+## MA 6 
+Desert temple, with some chests. Hillside can be held, thin bridge can help you lose mobs. The sphinx is a popular tourist attraction. 
 
-## MA 7 Large library hall with low chests. Boss rush, no normal waves, respawns and upgrades every 3 waves. Bosses progress from all the first bosses of all the arenas to the second boss of every arena and so on. Lots of cover and elevated staircase, use it against boss abilities.
+## MA 7 
+Large library hall with low chests. Boss rush, no normal waves, respawns and upgrades every 3 waves. Bosses progress from all the first bosses of all the arenas to the second boss of every arena and so on. Lots of cover and elevated staircase, use it against boss abilities.
 
-## MA 8 River area, no chests. Has vindicators, shulkers, and endermites. Clouds provide a short high ground.
+## MA 8 
+River area, no chests. Has vindicators, shulkers, and endermites. Clouds provide a short high ground.
 
-## MA 9 Tree arena, no chests. Has vindicators and witches. Mushrooms provide high ground, but beware spawns.
+## MA 9 
+Tree arena, no chests. Has vindicators and witches. Mushrooms provide high ground, but beware spawns.
 
-## MA 10 Stone arena, no chests. Wynncraft reference? Multiphase bosses included. Raiseable cover through pressure plates. 
+## MA 10 
+Stone arena, no chests. Wynncraft reference? Multiphase bosses included. Raiseable cover through pressure plates. 
