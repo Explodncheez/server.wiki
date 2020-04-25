@@ -12,3 +12,26 @@ Mobs get stronger, faster, and more healthy as the Wave number increases.
 * Chests on stages can have useful bandages or apples, but only one person can take them
 * More players will increase difficulty and boss health
 
+**Rough details on arenas**
+## MA 1
+Small forest with two buildings, some chest loot. Mostly easier normal mobs with some nether waves with pigmen, ghasts, etc. Beware the swarm waves..
+
+## MA 2
+Nether biome, has some chests. Expect creeper waves and multiple "Bomby" boss waves. Consists of mostly bosses. Lava islands provide respite from creepers.
+
+## MA 3
+Tight prison area, has some chests. Normal mobs with witches, blazes, and ghasts. Roofs can be climbed, but mob spawns there and many can hit you.
+
+## MA 4 Library like building with courtyard, low chest loot. Normal mobs with some charged creeper waves. Lots of area to move.
+
+## MA 5 Round courtyard with fountain, no chest loot. Any enemy can appear. Random waves, random boss appearances, random upgrades, good luck.
+
+## MA 6 Desert temple, with some chests. Hillside can be held, thin bridge can help you lose mobs. The sphinx is a popular tourist attraction. 
+
+## MA 7 Large library hall with low chests. Boss rush, no normal waves, respawns and upgrades every 3 waves. Bosses progress from all the first bosses of all the arenas to the second boss of every arena and so on. Lots of cover and elevated staircase, use it against boss abilities.
+
+## MA 8 River area, no chests. Has vindicators, shulkers, and endermites. Clouds provide a short high ground.
+
+## MA 9 Tree arena, no chests. Has vindicators and witches. Mushrooms provide high ground, but beware spawns.
+
+## MA 10 Stone arena, no chests. Wynncraft reference? Multiphase bosses included. Raiseable cover through pressure plates. 
