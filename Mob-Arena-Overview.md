@@ -1,6 +1,8 @@
-Mob Arena is a co-op team game in which you battles waves of mobs with neat classes and abilities. Equipment is provided for you in the form of classes - you don’t need to (and can’t) use your own gear!  
+Mob Arena is a co-op team game in which you battle waves of mobs with classes and abilities. Equipment is provided for you in the form of classes - you can’t use your own gear or get any advantages outside of the game mode!  
 To select a class while in a lobby, click on the sign with the corresponding class you want to use. To select abilities, right click on the “**Ability Selection**” sign below any class sign. You can choose one ability from each row, for five in total.
 Mobs get stronger, faster, and more healthy as the Wave number increases.
+## Stockpile ![](https://i.imgur.com/hrd56ij.png)
+The stockpile is accessed midgame with the chest on your hotbar. You can take and place items freely, and you can deposit 50 dollars at a time which takes on an item form in the pile which becomes money again when withdrawn. Dying with spells in your inventory will deposit all of them if there's room in the pile. Money and bandages are NEVER deposited automatically.
 
 **Helpful Notes:**
 * Enemies can rarely drop bandages or spells
