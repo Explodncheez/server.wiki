@@ -1,1 +1,0 @@
-Bugs are tiny agents that exist inside of computers. They are sent by Mojang, and they appear when people try to make Minecraft good by coding things in. Since Mojang doesn't want Minecraft to be good anymore, they send bugs to break the game after coding in cool stuff.
