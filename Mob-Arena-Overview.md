@@ -1,5 +1,5 @@
 Mob Arena is a co-op team game in which you battle waves of mobs with classes and abilities. Equipment is provided for you in the form of classes - you can’t use your own gear or get any advantages outside of the game mode!  
-To select a class while in a lobby, click on the sign with the corresponding class you want to use. To select abilities, right click on the “**Ability Selection**” sign below any class sign. You can choose one ability from each row, for five in total.
+To select or edit a class while in a lobby, click on the sign with the corresponding class you want to use, then left click to select a loadout and right click to edit it. Lower "Ability" signs also let you select any class first. To select abilities, right click one of your loadouts after selecting a class. You can choose one ability from each row, for five in total. Type /a mid game to review your abilities and how to use them!   
 Mobs get stronger, faster, and more healthy as the Wave number increases.
 ## Stockpile ![](https://i.imgur.com/hrd56ij.png)
 The stockpile is accessed midgame with the chest on your hotbar. You can take and place items freely, and you can deposit 50 dollars at a time which takes on an item form in the pile which becomes money again when withdrawn. Dying with spells in your inventory will deposit all of them if there's room in the pile. Money and bandages are NEVER deposited automatically.
@@ -20,13 +20,13 @@ Everything that can be purchased is as follows:
 * Spell of Resurrection: $3000 Revives all dead teammates, and fully heals living ones
 
 **Helpful Notes:**
-* Enemies can rarely drop bandages or spells
-* Bandages heal instantly
-* With rare exceptions (e.g 2,7), all bosses drop spells, Strikings and Flaming Impacts plus one special spell
-* Bosses left untouched or bosses targeting a wolf too long heal to full health
+* Enemies can rarely drop bandages or spells (Striking, Flaming Impact)
+* Bandages apply/use instantly
+* With rare exceptions all bosses drop some spells of Striking and/or Flaming Impact plus one special spell
+* Bosses left untouched or bosses targeting a wolf/nothing too long heal to full health
 * Spells and potions are flammable and destructible through creepers and lava
 * Bosses have consistency in their attack patterns
-* Chests on stages can have useful bandages or apples, but only one person can take them
+* Chests on stages can have useful bandages and items, but there's not a copy of loot for each player!
 * More players will increase difficulty and boss health
 
 **Rough details on arenas**
