@@ -3,6 +3,21 @@ To select a class while in a lobby, click on the sign with the corresponding cla
 Mobs get stronger, faster, and more healthy as the Wave number increases.
 ## Stockpile ![](https://i.imgur.com/hrd56ij.png)
 The stockpile is accessed midgame with the chest on your hotbar. You can take and place items freely, and you can deposit 50 dollars at a time which takes on an item form in the pile which becomes money again when withdrawn. Dying with spells in your inventory will deposit all of them if there's room in the pile. Money and bandages are NEVER deposited automatically.
+## Mob Arena Shop ![](https://i.imgur.com/91LPCc0.png)
+Collect coins from defeated enemies to spend here!
+Everything that can be purchased is as follows:
+* Bandages: $80 Heals 6 health
+* Super Antidote: $350 Gives bad effect immunity for 1:30
+* Super Restore: $240 Heals 20 health and cures bad effects
+* Spell of striking: $60 Summons lighting where you're aiming. 24 dmg 1.5 block range, has a brief stun
+* Spell of Flaming Impact: $240 Launches a fireball where you're aiming. 15-30 dmg 5 block range
+* Tome of Upgrades: $1200 Drag and drop on an item to upgrade it! Max upgrades: 4-Swords, Axes, Bows 3-Armor
+* Soul Phylactery: $1500 Appears in your inventory after death, use to revive. If match ends from team death it cannot be used
+* Spell of Equilibrium: $280 Averages the health of all living players
+* Spell of Forfeiture: $1000 Halves the health of all enemies and players. Does maximum of 300 damage to enemies
+* Spell of Rage: $1500 For 30 seconds all living players gain 20% rage per second
+* Spell of Shielding: $2000 Adds 50 points of Shield to all living players
+* Spell of Resurrection: $3000 Revives all dead teammates, and fully heals living ones
 
 **Helpful Notes:**
 * Enemies can rarely drop bandages or spells
