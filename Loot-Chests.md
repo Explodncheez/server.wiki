@@ -12,6 +12,8 @@ Loot Chests give you a chance boost for unique items depending on how many playe
 10 players: +34.3%  
 11+ players: +40.0%  
 
+LOOT CHESTS RESET EVERY WEEK
+
 ### Special Loot
 | Icon | Item | Source | Description |
 | :---: | :---: | :---: | --- |
