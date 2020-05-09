@@ -1,1 +1,3 @@
-figure it out eh
+Mob Arena V takes place in a squared arena against a single boss. The arena can only be played on Veteran difficulty, and requires at least two players. The boss has abilities that require a lot of teamwork and communication, It's a technical boss fight! Like many other bosses, there's a lot of consistency so be sure to learn when and why things happen. Mob Arena V is the **only** source of magical wands.
+
+![](https://i.imgur.com/KOHvzxF.png)
