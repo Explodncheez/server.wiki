@@ -18,6 +18,8 @@
 `/find [name]` | Searches your current world for all of your pets with that name.
 `/brag [statistic] <data>` | Officially shouts out your statistic to the world. Use [TAB] to view field possibilities.
 `/rank [char] <stat>` | Lists Mob Arena rankings. Use [TAB] to view field possibilities.
+`/yeet ` | Yeets an item very far. Please be careful.
+
 
 ## Messaging
 | Command | What it Does |
@@ -33,10 +35,6 @@
 | :---: | --- |
 `/home` | Teleport to your home bed. 5 second delay; you must stand still.
 `/spawn` | Teleport to the overworld spawn. 5 second delay; you must stand still.
-`/tpto [player]` | Request to teleport to a player. Requires 1 Token of Teleportation.
-`/tphere [player]` | Ask someone to teleport to you. Requires 1 Token of Teleportation.
-`/tpaccept` | Accepts your current pending teleport request.
-`/tpdeny` | Rejects your current pending teleport request.
 
 ## Lock Signs
 | Command | What it Does |
@@ -56,7 +54,7 @@
 `/claim remove [player] <id>` | Remove a player from the region specified, or your current region if no region ID is provided.
 
 ## Mob Arena
-**Available arenas:** 1, 2, 3, 4, 5, 6, 7, 8, 9 j, v, b
+**Available arenas:** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, clown, j, v, b
 
 | Command | What it Does |
 | :---: | --- |
