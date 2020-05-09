@@ -14,5 +14,6 @@ Add Password | Non-added players must type in a password to teleport to the lode
 Toggle Lock | Locked lodestones are not visible in the lodestone menu unless the viewer is added as a member.
 Member List | Opens a sub-menu that shows all players added to the lodestone. You can add and remove members from this sub-menu.
 
-Only the lodestone owner may break a lodestone.
-When broken, the lodestone becomes inactive, and must be crafted with **1 diamond block** before being usable again.
+A lodestone can be moved for free, within 32 blocks of it's first location. If you decide to break it you get 3 gold blocks and 3 diamonds
+Only the lodestone owner may break or move a lodestone.
+
