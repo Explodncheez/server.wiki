@@ -1,1 +1,1 @@
-.
+Legendary Gear are various pieces of equipment such as weapons and armor found in **any** loot chest (Though going out farther in the Shadow Realm increases drops). They have extreme stats and/or unique effects, though how powerful their abilities are is random and shown by a percentage next to the stat ranging 0-100, a percentage is also placed by the item name to give a general sense of how good the gear is overall.
