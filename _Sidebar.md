@@ -15,6 +15,7 @@
   * [Spirit Shields](https://github.com/Explodncheez/server/wiki/Spirit-Shields)
   * [Perfect Gems](https://github.com/Explodncheez/server/wiki/Perfect-Gems)
   * [Legendary Treasures](https://github.com/Explodncheez/server/wiki/Legendary-Treasures)
+  * [Legendary Gear](https://github.com/Explodncheez/server/wiki/Legendary-Gear)
 * [Safe Deposit](https://github.com/Explodncheez/server/wiki/Safe-Deposit)
 
 ## Content
