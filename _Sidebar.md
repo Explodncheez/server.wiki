@@ -24,6 +24,7 @@
 * [Stew Pots](https://github.com/Explodncheez/server/wiki/Stew-Pots)
 * [Power Tools](https://github.com/Explodncheez/server/wiki/Power-Tools)
 * [Pet Insurance](https://github.com/Explodncheez/server/wiki/Pet-Insurance)
+* [Potion Orbs](https://github.com/Explodncheez/server/wiki/Potion-Orbs)
 * **Quests**
   * [Overview](https://github.com/Explodncheez/server/wiki/Quests)
   * [Shop Rewards](https://github.com/Explodncheez/server/wiki/Quest-Shop-Rewards)
