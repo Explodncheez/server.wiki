@@ -79,7 +79,7 @@
 | Augment | Target | Max Level | Effect | Scrap Possibilities upon Disassembly |
 | :----------: | :---: | :---: | ------------------------ | :--------------------: |
 | Aftershock | Weapons | 4 | 	Upon killing a mob, has a (LVL x 5%) chance to create an explosion for (110% + LVL x 10%) weapon damage and a radius of (3 + LVL x 0.5) blocks. | \| Explosive  \|  Unstable  \| |
-| Corrosive | Weapons | 2 | Inflicts Wither (LVL) for 8 seconds. |  
+| Corrosive | Weapons | 2 | Inflicts Wither (LVL) for 8 seconds. | \| Dark \| \| Tainted \| \| Undead \| 
 | Enderbane | Weapons | 3 | Increases melee damage against Enderman, Ender Dragon, and Endermites by 10% per level. | \| Ender  \| |
 | Fire Aspect | Weapons | 2 | Same as vanilla.<br>You cannot have Fire and Ice Aspect on the same item. | \| Infernal  \|  Draconic  \| |
 | Knockback | Weapons | 3 | Same as Vanilla. | \| Bulky  \|  Blade  \|  Brutal  \| |
