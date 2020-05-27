@@ -22,6 +22,7 @@
 | Protection Projectile | Armor | 4 | Same as vanilla. | \| Holey  \|  Tough  \| |
 | Protection | Armor | 4 | Same as vanilla. | \| Soft  \|  Deflecting  \|  Basic  \|  Impenetrable  \|  Regenerative  \|  Tough  \|  Metallic  \| |
 | Retribution | Armor | 3 | If you die, deals damage equivalent to (7 + LVL)% of item durability to your killer. | \| Soul  \|  Deflecting  \|  Undead  \|  Brutal  \| |
+| Salvation | Armor | 3 | (0.5 + 0.5 x LVL)% chance to reduce incoming damage to 1. Chance adds across all armor pieces. | \| Soul  \|  Deflecting  \|  Lucky  \| |
 | Vitality | Armor | 3 | Increases natural regeneration amount by 10% per level, adding across all armor pieces. | \| Salubrious  \|  Regenerative  \| |
 | Wrath | Armor | 3 | Creates an explosion for (10 + LVL x 5) damage and (0.9 + LVL x 0.3) knockback if you die. | \| Soul  \|  Unstable  \|  Destructive  \|  Undead  \|  Brutal  \| |
 
