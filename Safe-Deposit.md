@@ -1,4 +1,4 @@
-![](https://lh4.googleusercontent.com/f5zgIAPkUBUKuf5Hea-DvG9Eu6LaVeiL7zvLQy30INIIVXIibpDRuhxFMD_b-EGBgP8gi6dbokg04ChTecD_MCyUwRvDXGBLRcnu4toF0s56FYxWsb8KKsWQKZkJUCjZ-pMzofRe)
+![](https://github.com/Explodncheez/server/blob/master/images/safetydeposit.PNG?raw=true)
 
 The only item storage system that’s safe from the seasonal server reset!
 You can open yours with the command _**/safedeposit**_, or _**/sd**_ for short.
@@ -33,6 +33,7 @@ This is meant as a system to keep your sentimental items and pets, not to give y
 | Pets*  | 7  | Holds filled pokeballs.  |
 |  Miscellaneous | 5  | Holds any of the above categories, and other miscellaneous items like heads, animal masks, shimmering charm, dragon egg, etc.  |
 | Mementos  | 18  | A special category - weapons and armor can be stored, but not withdrawn, in these slots. Think of it as a museum of all your past accomplishments - your “mementos”. **One** item may be withdrawn each season after four weeks pass.  |
+|Weapon Skins|9|Holds Ornament Kits|
 
 At the start of each season, you may withdraw 2 items from your Safe Deposit  immediately. After that, there is a set amount of time you must wait before withdrawing another item. The wait time is dependent on the number of free slots in your **Pets** and **Misc** categories when the previous season started:  
 **Wait Time = [150 - (15x)] minutes,**
